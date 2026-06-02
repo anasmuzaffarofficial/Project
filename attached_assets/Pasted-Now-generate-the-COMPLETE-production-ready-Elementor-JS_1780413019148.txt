@@ -1,0 +1,184 @@
+Now generate the COMPLETE production-ready Elementor JSON template for the entire Aitemad Marketing website.
+
+IMPORTANT REQUIREMENTS:
+
+• Output ONLY valid Elementor JSON structure.
+• The JSON must be import-ready inside WordPress Elementor Pro.
+• Do NOT provide explanations, notes, comments, markdown, placeholders, or instructions outside the JSON.
+• Generate the complete website structure, sections, containers, columns, widgets, spacing, typography, colors, and responsive settings.
+
+WEBSITE DETAILS:
+
+Company Name:
+Aitemad Marketing
+
+Industry:
+Real Estate Marketing
+Real Estate Investment
+Property Advisory
+Property Consultancy
+Property Sales & Marketing
+
+Brand Colors:
+Primary Blue: #1B2F8A
+Deep Navy: #0B163F
+White: #FFFFFF
+Light Gray: #F4F6F9
+Text Gray: #5F6674
+Black: #111111
+
+Typography:
+Headings: Outfit
+Body Text: Jost
+
+Design Style:
+Premium
+Luxury
+Corporate
+Modern
+High-Converting
+Investor-Focused
+
+PAGE BUILDER:
+Elementor Pro Latest Version
+Container-Based Layout (Flexbox Containers)
+No old Sections/Columns system.
+
+FULL PAGE STRUCTURE:
+
+1. Sticky Header
+
+* Logo
+* Navigation Menu
+* Book Consultation CTA
+* Mobile Hamburger Menu
+
+2. Hero Section
+
+* Full viewport height
+* Luxury real estate background
+* Main headline
+* Subheadline
+* Primary CTA
+* Secondary CTA
+* Trust badges
+* Statistics counters
+
+3. Buy / Sell / Invest Segmentation Section
+
+* 3 premium cards
+* Icons
+* Hover animations
+
+4. About Aitemad Marketing
+
+* Company Story
+* Mission
+* Vision
+* Core Values
+* Image Layout
+
+5. Why Choose Aitemad
+
+* 6 feature cards
+* Premium icons
+* Hover effects
+
+6. Featured Projects
+
+* Dynamic project cards
+* Filters
+* CTA buttons
+
+7. Investment ROI Calculator Section
+
+* Modern calculator UI
+* Lead capture form
+
+8. Property Finder Section
+
+* Advanced search interface
+
+9. Market Insights / Blog Section
+
+* Latest articles layout
+
+10. Testimonials Section
+
+* Video testimonials carousel
+* Client reviews
+
+11. Trust & Credibility Section
+
+* Office gallery
+* Certifications
+* Achievements
+* Statistics
+
+12. Consultation CTA Section
+
+* High-converting lead form
+* WhatsApp CTA
+
+13. FAQ Section
+
+* Accordion layout
+* SEO-friendly content
+
+14. Contact Section
+
+* Contact form
+* Google Map
+* Address
+* Phone
+* Email
+* Social links
+
+15. Premium Footer
+
+* Company information
+* Quick links
+* Services
+* Contact details
+* Social icons
+* Copyright
+
+RESPONSIVENESS:
+
+Create fully responsive layouts for:
+
+• Mobile (320px–767px)
+• Tablet (768px–1024px)
+• Desktop (1025px+)
+
+Requirements:
+• Mobile-first design
+• No horizontal scrolling
+• Proper spacing
+• Responsive typography
+• Responsive images
+• Stacked mobile layouts
+• Touch-friendly buttons
+• Optimized forms
+• Mobile navigation drawer
+
+ANIMATIONS:
+
+• Entrance animations
+• Fade-up effects
+• Hover effects
+• Counter animations
+• Smooth transitions
+• Premium micro-interactions
+
+SEO REQUIREMENTS:
+
+• Semantic structure
+• H1-H6 hierarchy
+• Schema-ready structure
+• Fast loading
+• Core Web Vitals optimized
+
+OUTPUT FORMAT:
+
+Generate ONE complete Elementor Pro JSON file containing every section, container, widget, style setting, responsive setting, spacing value, typography setting, color setting, and animation setting required to import directly into Elementor without additional editing.

@@ -1,0 +1,2824 @@
+[
+  {
+    "id": "a1b2c3d4",
+    "elType": "container",
+    "settings": {
+      "content_width": "full",
+      "flex_direction": "row",
+      "flex_wrap": "nowrap",
+      "justify_content": "space-between",
+      "align_items": "center",
+      "background_background": "classic",
+      "background_color": "#1B2F8A",
+      "padding": { "top": "14", "right": "40", "bottom": "14", "left": "40", "unit": "px", "isLinked": false },
+      "padding_mobile": { "top": "12", "right": "20", "bottom": "12", "left": "20", "unit": "px", "isLinked": false },
+      "position": "fixed",
+      "z_index": 999,
+      "box_shadow_box_shadow_type": "yes",
+      "box_shadow_box_shadow": { "horizontal": 0, "vertical": 4, "blur": 20, "spread": 0, "color": "rgba(27,47,138,0.25)" },
+      "width": { "size": 100, "unit": "%" },
+      "top": { "size": 0, "unit": "px" },
+      "_element_id": "site-header",
+      "css_classes": "site-header"
+    },
+    "elements": [
+      {
+        "id": "logo_widget",
+        "elType": "widget",
+        "widgetType": "image",
+        "settings": {
+          "image": { "url": "/logo-dark.jpeg", "alt": "Aitemad Marketing" },
+          "image_size": "custom",
+          "image_custom_dimension": { "width": "180", "height": "52" },
+          "width": { "size": 180, "unit": "px" }
+        }
+      },
+      {
+        "id": "nav_widget",
+        "elType": "widget",
+        "widgetType": "nav-menu",
+        "settings": {
+          "menu": "primary",
+          "layout": "horizontal",
+          "dropdown": "mobile",
+          "toggle_align": "right",
+          "heading_typography_typography": "custom",
+          "heading_typography_font_family": "Jost",
+          "heading_typography_font_size": { "size": 15, "unit": "px" },
+          "heading_typography_font_weight": "500",
+          "color": "#FFFFFF",
+          "color_hover": "#F4F6F9",
+          "pointer": "underline",
+          "animation_duration": "0.3s",
+          "mobile_menu_background_color": "#0B163F",
+          "mobile_menu_color": "#FFFFFF"
+        }
+      },
+      {
+        "id": "cta_btn_header",
+        "elType": "widget",
+        "widgetType": "button",
+        "settings": {
+          "text": "Book Consultation",
+          "link": { "url": "#contact" },
+          "button_type": "info",
+          "background_color": "#FFFFFF",
+          "button_text_color": "#1B2F8A",
+          "border_radius": { "top": "6", "right": "6", "bottom": "6", "left": "6", "unit": "px", "isLinked": true },
+          "typography_typography": "custom",
+          "typography_font_family": "Jost",
+          "typography_font_size": { "size": 14, "unit": "px" },
+          "typography_font_weight": "600",
+          "padding": { "top": "12", "right": "28", "bottom": "12", "left": "28", "unit": "px", "isLinked": false },
+          "hover_color": "#1B2F8A",
+          "button_background_hover_color": "#F4F6F9",
+          "hover_border_color": "#F4F6F9"
+        }
+      }
+    ]
+  },
+  {
+    "id": "hero_section",
+    "elType": "container",
+    "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "justify_content": "center",
+      "align_items": "center",
+      "min_height": { "size": 100, "unit": "vh" },
+      "background_background": "classic",
+      "background_image": { "url": "https://images.unsplash.com/photo-1486325212027-8081e485255e?w=1920&q=80", "alt": "Karachi Luxury Real Estate Skyline" },
+      "background_position": "center center",
+      "background_size": "cover",
+      "background_attachment": "fixed",
+      "padding": { "top": "120", "right": "40", "bottom": "80", "left": "40", "unit": "px", "isLinked": false },
+      "padding_mobile": { "top": "100", "right": "20", "bottom": "60", "left": "20", "unit": "px", "isLinked": false },
+      "text_align": "center",
+      "_element_id": "home"
+    },
+    "elements": [
+      {
+        "id": "hero_overlay",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "position": "absolute",
+          "width": { "size": 100, "unit": "%" },
+          "height": { "size": 100, "unit": "%" },
+          "top": { "size": 0, "unit": "px" },
+          "left": { "size": 0, "unit": "px" },
+          "background_background": "gradient",
+          "background_gradient_angle": { "size": 135, "unit": "deg" },
+          "background_color": "rgba(11,22,63,0.85)",
+          "background_color_stop": { "size": 0, "unit": "%" },
+          "background_color_b": "rgba(27,47,138,0.70)",
+          "background_color_b_stop": { "size": 100, "unit": "%" },
+          "z_index": 0
+        },
+        "elements": []
+      },
+      {
+        "id": "hero_content_wrap",
+        "elType": "container",
+        "settings": {
+          "content_width": "boxed",
+          "flex_direction": "column",
+          "align_items": "center",
+          "gap": { "size": 32, "unit": "px" },
+          "z_index": 2,
+          "max_width": { "size": 900, "unit": "px" }
+        },
+        "elements": [
+          {
+            "id": "hero_tag",
+            "elType": "widget",
+            "widgetType": "text-editor",
+            "settings": {
+              "editor": "<p style=\"background:rgba(255,255,255,0.12);display:inline-block;padding:8px 24px;border-radius:40px;color:#FFFFFF;font-family:Jost;font-size:14px;font-weight:500;letter-spacing:2px;text-transform:uppercase;\">Pakistan's Premier Real Estate Advisors</p>",
+              "animation": "fadeInDown",
+              "animation_duration": "slow"
+            }
+          },
+          {
+            "id": "hero_heading",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+              "title": "Invest Smart. Buy Better. Build Wealth With Confidence.",
+              "header_size": "h1",
+              "align": "center",
+              "title_color": "#FFFFFF",
+              "typography_typography": "custom",
+              "typography_font_family": "Outfit",
+              "typography_font_size": { "size": 64, "unit": "px" },
+              "typography_font_size_tablet": { "size": 44, "unit": "px" },
+              "typography_font_size_mobile": { "size": 32, "unit": "px" },
+              "typography_font_weight": "800",
+              "typography_line_height": { "size": 1.15, "unit": "em" },
+              "animation": "fadeInUp",
+              "animation_duration": "slow",
+              "animation_delay": 200
+            }
+          },
+          {
+            "id": "hero_subheading",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+              "title": "Helping investors, buyers, and sellers make profitable real estate decisions through expert advisory and premium opportunities.",
+              "header_size": "p",
+              "align": "center",
+              "title_color": "rgba(255,255,255,0.85)",
+              "typography_typography": "custom",
+              "typography_font_family": "Jost",
+              "typography_font_size": { "size": 20, "unit": "px" },
+              "typography_font_size_tablet": { "size": 18, "unit": "px" },
+              "typography_font_size_mobile": { "size": 16, "unit": "px" },
+              "typography_font_weight": "300",
+              "typography_line_height": { "size": 1.75, "unit": "em" },
+              "max_width": { "size": 720, "unit": "px" },
+              "animation": "fadeInUp",
+              "animation_duration": "slow",
+              "animation_delay": 400
+            }
+          },
+          {
+            "id": "hero_buttons_row",
+            "elType": "container",
+            "settings": {
+              "flex_direction": "row",
+              "flex_direction_mobile": "column",
+              "justify_content": "center",
+              "align_items": "center",
+              "gap": { "size": 16, "unit": "px" },
+              "animation": "fadeInUp",
+              "animation_duration": "slow",
+              "animation_delay": 600
+            },
+            "elements": [
+              {
+                "id": "hero_cta_primary",
+                "elType": "widget",
+                "widgetType": "button",
+                "settings": {
+                  "text": "Book Free Consultation",
+                  "link": { "url": "#contact" },
+                  "background_color": "#FFFFFF",
+                  "button_text_color": "#1B2F8A",
+                  "hover_color": "#FFFFFF",
+                  "button_background_hover_color": "#1B2F8A",
+                  "border_radius": { "top": "8", "right": "8", "bottom": "8", "left": "8", "unit": "px", "isLinked": true },
+                  "padding": { "top": "18", "right": "40", "bottom": "18", "left": "40", "unit": "px", "isLinked": false },
+                  "padding_mobile": { "top": "16", "right": "32", "bottom": "16", "left": "32", "unit": "px", "isLinked": false },
+                  "typography_font_family": "Jost",
+                  "typography_font_size": { "size": 16, "unit": "px" },
+                  "typography_font_weight": "600",
+                  "box_shadow_box_shadow_type": "yes",
+                  "box_shadow_box_shadow": { "horizontal": 0, "vertical": 8, "blur": 32, "spread": 0, "color": "rgba(0,0,0,0.25)" },
+                  "width_mobile": { "size": 100, "unit": "%" }
+                }
+              },
+              {
+                "id": "hero_cta_whatsapp",
+                "elType": "widget",
+                "widgetType": "button",
+                "settings": {
+                  "text": "WhatsApp Expert",
+                  "link": { "url": "https://wa.me/923255822254?text=Hello%20Aitemad%20Marketing!", "is_external": true },
+                  "icon": { "library": "fa-brands", "value": "fab fa-whatsapp" },
+                  "icon_align": "left",
+                  "icon_indent": { "size": 10, "unit": "px" },
+                  "background_color": "transparent",
+                  "button_text_color": "#FFFFFF",
+                  "border_border": "solid",
+                  "border_color": "rgba(255,255,255,0.6)",
+                  "border_width": { "top": "2", "right": "2", "bottom": "2", "left": "2", "unit": "px", "isLinked": true },
+                  "hover_color": "#111111",
+                  "button_background_hover_color": "#25D366",
+                  "hover_border_color": "#25D366",
+                  "border_radius": { "top": "8", "right": "8", "bottom": "8", "left": "8", "unit": "px", "isLinked": true },
+                  "padding": { "top": "18", "right": "40", "bottom": "18", "left": "40", "unit": "px", "isLinked": false },
+                  "padding_mobile": { "top": "16", "right": "32", "bottom": "16", "left": "32", "unit": "px", "isLinked": false },
+                  "typography_font_family": "Jost",
+                  "typography_font_size": { "size": 16, "unit": "px" },
+                  "typography_font_weight": "600",
+                  "width_mobile": { "size": 100, "unit": "%" }
+                }
+              }
+            ]
+          },
+          {
+            "id": "hero_trust_badges",
+            "elType": "container",
+            "settings": {
+              "flex_direction": "row",
+              "flex_wrap": "wrap",
+              "justify_content": "center",
+              "gap": { "size": 32, "unit": "px" },
+              "gap_mobile": { "size": 16, "unit": "px" },
+              "margin": { "top": "24", "right": "0", "bottom": "0", "left": "0", "unit": "px", "isLinked": false },
+              "animation": "fadeInUp",
+              "animation_duration": "slow",
+              "animation_delay": 800
+            },
+            "elements": [
+              {
+                "id": "badge_1",
+                "elType": "widget",
+                "widgetType": "text-editor",
+                "settings": {
+                  "editor": "<div style=\"display:flex;align-items:center;gap:8px;color:#FFFFFF;\"><span style=\"font-size:22px;\">&#10003;</span><div><strong style=\"font-family:Outfit;font-size:18px;font-weight:700;\">1000+</strong><br><span style=\"font-family:Jost;font-size:13px;opacity:0.8;\">Happy Clients</span></div></div>"
+                }
+              },
+              {
+                "id": "badge_2",
+                "elType": "widget",
+                "widgetType": "text-editor",
+                "settings": {
+                  "editor": "<div style=\"display:flex;align-items:center;gap:8px;color:#FFFFFF;\"><span style=\"font-size:22px;\">&#10003;</span><div><strong style=\"font-family:Outfit;font-size:18px;font-weight:700;\">50+</strong><br><span style=\"font-family:Jost;font-size:13px;opacity:0.8;\">Verified Projects</span></div></div>"
+                }
+              },
+              {
+                "id": "badge_3",
+                "elType": "widget",
+                "widgetType": "text-editor",
+                "settings": {
+                  "editor": "<div style=\"display:flex;align-items:center;gap:8px;color:#FFFFFF;\"><span style=\"font-size:22px;\">&#10003;</span><div><strong style=\"font-family:Outfit;font-size:18px;font-weight:700;\">25+</strong><br><span style=\"font-family:Jost;font-size:13px;opacity:0.8;\">Professional Advisors</span></div></div>"
+                }
+              },
+              {
+                "id": "badge_4",
+                "elType": "widget",
+                "widgetType": "text-editor",
+                "settings": {
+                  "editor": "<div style=\"display:flex;align-items:center;gap:8px;color:#FFFFFF;\"><span style=\"font-size:22px;\">&#10003;</span><div><strong style=\"font-family:Outfit;font-size:18px;font-weight:700;\">Karachi</strong><br><span style=\"font-family:Jost;font-size:13px;opacity:0.8;\">Based Team</span></div></div>"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "segment_section",
+    "elType": "container",
+    "settings": {
+      "content_width": "boxed",
+      "flex_direction": "column",
+      "align_items": "center",
+      "background_background": "classic",
+      "background_color": "#F4F6F9",
+      "padding": { "top": "100", "right": "40", "bottom": "100", "left": "40", "unit": "px", "isLinked": false },
+      "padding_mobile": { "top": "60", "right": "20", "bottom": "60", "left": "20", "unit": "px", "isLinked": false },
+      "_element_id": "services"
+    },
+    "elements": [
+      {
+        "id": "segment_heading",
+        "elType": "widget",
+        "widgetType": "heading",
+        "settings": {
+          "title": "How Can We Help You?",
+          "header_size": "h2",
+          "align": "center",
+          "title_color": "#0B163F",
+          "typography_font_family": "Outfit",
+          "typography_font_size": { "size": 44, "unit": "px" },
+          "typography_font_size_mobile": { "size": 30, "unit": "px" },
+          "typography_font_weight": "700",
+          "animation": "fadeInUp"
+        }
+      },
+      {
+        "id": "segment_sub",
+        "elType": "widget",
+        "widgetType": "heading",
+        "settings": {
+          "title": "Choose your path and let our expert advisors guide you to the best real estate decision.",
+          "header_size": "p",
+          "align": "center",
+          "title_color": "#5F6674",
+          "typography_font_family": "Jost",
+          "typography_font_size": { "size": 18, "unit": "px" },
+          "typography_font_size_mobile": { "size": 16, "unit": "px" },
+          "typography_font_weight": "300",
+          "margin": { "top": "12", "bottom": "60", "unit": "px", "isLinked": false }
+        }
+      },
+      {
+        "id": "segment_cards_row",
+        "elType": "container",
+        "settings": {
+          "flex_direction": "row",
+          "flex_direction_mobile": "column",
+          "flex_wrap": "wrap",
+          "justify_content": "center",
+          "gap": { "size": 28, "unit": "px" },
+          "width": { "size": 100, "unit": "%" }
+        },
+        "elements": [
+          {
+            "id": "card_buy",
+            "elType": "container",
+            "settings": {
+              "flex_direction": "column",
+              "align_items": "flex-start",
+              "background_background": "classic",
+              "background_color": "#FFFFFF",
+              "border_radius": { "top": "16", "right": "16", "bottom": "16", "left": "16", "unit": "px", "isLinked": true },
+              "box_shadow_box_shadow_type": "yes",
+              "box_shadow_box_shadow": { "horizontal": 0, "vertical": 8, "blur": 40, "spread": 0, "color": "rgba(27,47,138,0.10)" },
+              "padding": { "top": "48", "right": "40", "bottom": "48", "left": "40", "unit": "px", "isLinked": false },
+              "width": { "size": 31, "unit": "%" },
+              "width_tablet": { "size": 45, "unit": "%" },
+              "width_mobile": { "size": 100, "unit": "%" },
+              "border_border": "solid",
+              "border_color": "rgba(27,47,138,0.08)",
+              "border_width": { "top": "1", "right": "1", "bottom": "1", "left": "1", "unit": "px", "isLinked": true },
+              "transition_duration": 300,
+              "hover_border_color": "#1B2F8A",
+              "animation": "fadeInUp",
+              "animation_delay": 0,
+              "css_classes": "segment-card"
+            },
+            "elements": [
+              {
+                "id": "buy_icon",
+                "elType": "widget",
+                "widgetType": "icon",
+                "settings": {
+                  "icon": { "library": "fa-solid", "value": "fas fa-home" },
+                  "primary_color": "#1B2F8A",
+                  "size": { "size": 48, "unit": "px" },
+                  "rotate": { "size": 0, "unit": "deg" },
+                  "margin": { "bottom": "24", "unit": "px", "isLinked": false }
+                }
+              },
+              {
+                "id": "buy_title",
+                "elType": "widget",
+                "widgetType": "heading",
+                "settings": {
+                  "title": "Buy Property",
+                  "header_size": "h3",
+                  "title_color": "#0B163F",
+                  "typography_font_family": "Outfit",
+                  "typography_font_size": { "size": 26, "unit": "px" },
+                  "typography_font_weight": "700",
+                  "margin": { "bottom": "16", "unit": "px", "isLinked": false }
+                }
+              },
+              {
+                "id": "buy_desc",
+                "elType": "widget",
+                "widgetType": "text-editor",
+                "settings": {
+                  "editor": "<p style=\"font-family:Jost;font-size:16px;color:#5F6674;line-height:1.75;font-weight:300;\">Find your dream home or ideal investment property from our curated portfolio of verified residential and commercial listings across Karachi.</p>",
+                  "margin": { "bottom": "32", "unit": "px", "isLinked": false }
+                }
+              },
+              {
+                "id": "buy_cta",
+                "elType": "widget",
+                "widgetType": "button",
+                "settings": {
+                  "text": "Find Properties",
+                  "link": { "url": "#projects" },
+                  "icon": { "library": "fa-solid", "value": "fas fa-arrow-right" },
+                  "icon_align": "right",
+                  "icon_indent": { "size": 8, "unit": "px" },
+                  "background_color": "#1B2F8A",
+                  "button_text_color": "#FFFFFF",
+                  "hover_color": "#FFFFFF",
+                  "button_background_hover_color": "#0B163F",
+                  "border_radius": { "top": "8", "right": "8", "bottom": "8", "left": "8", "unit": "px", "isLinked": true },
+                  "padding": { "top": "14", "right": "28", "bottom": "14", "left": "28", "unit": "px", "isLinked": false },
+                  "typography_font_family": "Jost",
+                  "typography_font_weight": "600"
+                }
+              }
+            ]
+          },
+          {
+            "id": "card_sell",
+            "elType": "container",
+            "settings": {
+              "flex_direction": "column",
+              "align_items": "flex-start",
+              "background_background": "classic",
+              "background_color": "#1B2F8A",
+              "border_radius": { "top": "16", "right": "16", "bottom": "16", "left": "16", "unit": "px", "isLinked": true },
+              "box_shadow_box_shadow_type": "yes",
+              "box_shadow_box_shadow": { "horizontal": 0, "vertical": 16, "blur": 60, "spread": 0, "color": "rgba(27,47,138,0.30)" },
+              "padding": { "top": "48", "right": "40", "bottom": "48", "left": "40", "unit": "px", "isLinked": false },
+              "width": { "size": 31, "unit": "%" },
+              "width_tablet": { "size": 45, "unit": "%" },
+              "width_mobile": { "size": 100, "unit": "%" },
+              "animation": "fadeInUp",
+              "animation_delay": 150,
+              "css_classes": "segment-card featured"
+            },
+            "elements": [
+              {
+                "id": "sell_icon",
+                "elType": "widget",
+                "widgetType": "icon",
+                "settings": {
+                  "icon": { "library": "fa-solid", "value": "fas fa-sign" },
+                  "primary_color": "#FFFFFF",
+                  "size": { "size": 48, "unit": "px" },
+                  "margin": { "bottom": "24", "unit": "px", "isLinked": false }
+                }
+              },
+              {
+                "id": "sell_title",
+                "elType": "widget",
+                "widgetType": "heading",
+                "settings": {
+                  "title": "Sell Property",
+                  "header_size": "h3",
+                  "title_color": "#FFFFFF",
+                  "typography_font_family": "Outfit",
+                  "typography_font_size": { "size": 26, "unit": "px" },
+                  "typography_font_weight": "700",
+                  "margin": { "bottom": "16", "unit": "px", "isLinked": false }
+                }
+              },
+              {
+                "id": "sell_desc",
+                "elType": "widget",
+                "widgetType": "text-editor",
+                "settings": {
+                  "editor": "<p style=\"font-family:Jost;font-size:16px;color:rgba(255,255,255,0.80);line-height:1.75;font-weight:300;\">Get the best market value for your property. Our expert agents handle marketing, negotiation, and closing so you can sell faster and smarter.</p>",
+                  "margin": { "bottom": "32", "unit": "px", "isLinked": false }
+                }
+              },
+              {
+                "id": "sell_cta",
+                "elType": "widget",
+                "widgetType": "button",
+                "settings": {
+                  "text": "List Your Property",
+                  "link": { "url": "#contact" },
+                  "icon": { "library": "fa-solid", "value": "fas fa-arrow-right" },
+                  "icon_align": "right",
+                  "icon_indent": { "size": 8, "unit": "px" },
+                  "background_color": "#FFFFFF",
+                  "button_text_color": "#1B2F8A",
+                  "hover_color": "#FFFFFF",
+                  "button_background_hover_color": "#0B163F",
+                  "border_radius": { "top": "8", "right": "8", "bottom": "8", "left": "8", "unit": "px", "isLinked": true },
+                  "padding": { "top": "14", "right": "28", "bottom": "14", "left": "28", "unit": "px", "isLinked": false },
+                  "typography_font_family": "Jost",
+                  "typography_font_weight": "600"
+                }
+              }
+            ]
+          },
+          {
+            "id": "card_invest",
+            "elType": "container",
+            "settings": {
+              "flex_direction": "column",
+              "align_items": "flex-start",
+              "background_background": "classic",
+              "background_color": "#FFFFFF",
+              "border_radius": { "top": "16", "right": "16", "bottom": "16", "left": "16", "unit": "px", "isLinked": true },
+              "box_shadow_box_shadow_type": "yes",
+              "box_shadow_box_shadow": { "horizontal": 0, "vertical": 8, "blur": 40, "spread": 0, "color": "rgba(27,47,138,0.10)" },
+              "padding": { "top": "48", "right": "40", "bottom": "48", "left": "40", "unit": "px", "isLinked": false },
+              "width": { "size": 31, "unit": "%" },
+              "width_tablet": { "size": 45, "unit": "%" },
+              "width_mobile": { "size": 100, "unit": "%" },
+              "border_border": "solid",
+              "border_color": "rgba(27,47,138,0.08)",
+              "border_width": { "top": "1", "right": "1", "bottom": "1", "left": "1", "unit": "px", "isLinked": true },
+              "animation": "fadeInUp",
+              "animation_delay": 300,
+              "css_classes": "segment-card"
+            },
+            "elements": [
+              {
+                "id": "invest_icon",
+                "elType": "widget",
+                "widgetType": "icon",
+                "settings": {
+                  "icon": { "library": "fa-solid", "value": "fas fa-chart-line" },
+                  "primary_color": "#1B2F8A",
+                  "size": { "size": 48, "unit": "px" },
+                  "margin": { "bottom": "24", "unit": "px", "isLinked": false }
+                }
+              },
+              {
+                "id": "invest_title",
+                "elType": "widget",
+                "widgetType": "heading",
+                "settings": {
+                  "title": "Invest Property",
+                  "header_size": "h3",
+                  "title_color": "#0B163F",
+                  "typography_font_family": "Outfit",
+                  "typography_font_size": { "size": 26, "unit": "px" },
+                  "typography_font_weight": "700",
+                  "margin": { "bottom": "16", "unit": "px", "isLinked": false }
+                }
+              },
+              {
+                "id": "invest_desc",
+                "elType": "widget",
+                "widgetType": "text-editor",
+                "settings": {
+                  "editor": "<p style=\"font-family:Jost;font-size:16px;color:#5F6674;line-height:1.75;font-weight:300;\">Maximize your returns with data-driven investment strategies. We identify high-yield projects and guide you through every step of the investment journey.</p>",
+                  "margin": { "bottom": "32", "unit": "px", "isLinked": false }
+                }
+              },
+              {
+                "id": "invest_cta",
+                "elType": "widget",
+                "widgetType": "button",
+                "settings": {
+                  "text": "Explore Opportunities",
+                  "link": { "url": "#projects" },
+                  "icon": { "library": "fa-solid", "value": "fas fa-arrow-right" },
+                  "icon_align": "right",
+                  "icon_indent": { "size": 8, "unit": "px" },
+                  "background_color": "#1B2F8A",
+                  "button_text_color": "#FFFFFF",
+                  "hover_color": "#FFFFFF",
+                  "button_background_hover_color": "#0B163F",
+                  "border_radius": { "top": "8", "right": "8", "bottom": "8", "left": "8", "unit": "px", "isLinked": true },
+                  "padding": { "top": "14", "right": "28", "bottom": "14", "left": "28", "unit": "px", "isLinked": false },
+                  "typography_font_family": "Jost",
+                  "typography_font_weight": "600"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "about_section",
+    "elType": "container",
+    "settings": {
+      "content_width": "boxed",
+      "flex_direction": "row",
+      "flex_direction_mobile": "column",
+      "align_items": "center",
+      "gap": { "size": 80, "unit": "px" },
+      "gap_mobile": { "size": 48, "unit": "px" },
+      "background_background": "classic",
+      "background_color": "#FFFFFF",
+      "padding": { "top": "100", "right": "40", "bottom": "100", "left": "40", "unit": "px", "isLinked": false },
+      "padding_mobile": { "top": "60", "right": "20", "bottom": "60", "left": "20", "unit": "px", "isLinked": false },
+      "_element_id": "about"
+    },
+    "elements": [
+      {
+        "id": "about_text_col",
+        "elType": "container",
+        "settings": {
+          "flex_direction": "column",
+          "width": { "size": 50, "unit": "%" },
+          "width_mobile": { "size": 100, "unit": "%" },
+          "gap": { "size": 24, "unit": "px" }
+        },
+        "elements": [
+          {
+            "id": "about_label",
+            "elType": "widget",
+            "widgetType": "text-editor",
+            "settings": {
+              "editor": "<p style=\"font-family:Jost;font-size:13px;font-weight:600;color:#1B2F8A;text-transform:uppercase;letter-spacing:3px;\">About Aitemad Marketing</p>"
+            }
+          },
+          {
+            "id": "about_heading",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+              "title": "Karachi's Most Trusted Real Estate Advisory Firm",
+              "header_size": "h2",
+              "title_color": "#0B163F",
+              "typography_font_family": "Outfit",
+              "typography_font_size": { "size": 40, "unit": "px" },
+              "typography_font_size_mobile": { "size": 28, "unit": "px" },
+              "typography_font_weight": "700",
+              "typography_line_height": { "size": 1.25, "unit": "em" },
+              "animation": "fadeInLeft"
+            }
+          },
+          {
+            "id": "about_body",
+            "elType": "widget",
+            "widgetType": "text-editor",
+            "settings": {
+              "editor": "<p style=\"font-family:Jost;font-size:17px;color:#5F6674;line-height:1.8;font-weight:300;margin-bottom:20px;\">Aitemad Marketing was founded with a singular vision: to bring transparency, expertise, and genuine value to Pakistan's real estate market. Based in Karachi, we specialize in connecting serious investors, first-time buyers, and seasoned property sellers with opportunities that deliver real returns.</p><p style=\"font-family:Jost;font-size:17px;color:#5F6674;line-height:1.8;font-weight:300;\">Our team of certified property advisors, legal experts, and market analysts work together to ensure every transaction is secure, informed, and profitable for our clients.</p>"
+            }
+          },
+          {
+            "id": "about_values",
+            "elType": "container",
+            "settings": {
+              "flex_direction": "row",
+              "flex_wrap": "wrap",
+              "gap": { "size": 16, "unit": "px" }
+            },
+            "elements": [
+              {
+                "id": "val_trust",
+                "elType": "widget",
+                "widgetType": "text-editor",
+                "settings": {
+                  "editor": "<div style=\"background:#F4F6F9;border-left:3px solid #1B2F8A;padding:10px 16px;border-radius:4px;\"><strong style=\"font-family:Outfit;color:#0B163F;font-size:14px;\">Trust</strong><br><span style=\"font-family:Jost;color:#5F6674;font-size:13px;\">Transparent dealings always</span></div>"
+                }
+              },
+              {
+                "id": "val_expertise",
+                "elType": "widget",
+                "widgetType": "text-editor",
+                "settings": {
+                  "editor": "<div style=\"background:#F4F6F9;border-left:3px solid #1B2F8A;padding:10px 16px;border-radius:4px;\"><strong style=\"font-family:Outfit;color:#0B163F;font-size:14px;\">Expertise</strong><br><span style=\"font-family:Jost;color:#5F6674;font-size:13px;\">10+ years in the market</span></div>"
+                }
+              },
+              {
+                "id": "val_results",
+                "elType": "widget",
+                "widgetType": "text-editor",
+                "settings": {
+                  "editor": "<div style=\"background:#F4F6F9;border-left:3px solid #1B2F8A;padding:10px 16px;border-radius:4px;\"><strong style=\"font-family:Outfit;color:#0B163F;font-size:14px;\">Results</strong><br><span style=\"font-family:Jost;color:#5F6674;font-size:13px;\">Proven ROI for investors</span></div>"
+                }
+              },
+              {
+                "id": "val_community",
+                "elType": "widget",
+                "widgetType": "text-editor",
+                "settings": {
+                  "editor": "<div style=\"background:#F4F6F9;border-left:3px solid #1B2F8A;padding:10px 16px;border-radius:4px;\"><strong style=\"font-family:Outfit;color:#0B163F;font-size:14px;\">Community</strong><br><span style=\"font-family:Jost;color:#5F6674;font-size:13px;\">Rooted in Karachi</span></div>"
+                }
+              }
+            ]
+          },
+          {
+            "id": "about_stats_row",
+            "elType": "container",
+            "settings": {
+              "flex_direction": "row",
+              "justify_content": "flex-start",
+              "gap": { "size": 40, "unit": "px" },
+              "margin": { "top": "16", "unit": "px", "isLinked": false }
+            },
+            "elements": [
+              {
+                "id": "stat_clients",
+                "elType": "widget",
+                "widgetType": "counter",
+                "settings": {
+                  "starting_number": 0,
+                  "ending_number": 1000,
+                  "suffix": "+",
+                  "title": "Happy Clients",
+                  "number_color": "#1B2F8A",
+                  "number_typography_font_family": "Outfit",
+                  "number_typography_font_size": { "size": 40, "unit": "px" },
+                  "number_typography_font_weight": "800",
+                  "title_color": "#5F6674",
+                  "title_typography_font_family": "Jost",
+                  "title_typography_font_size": { "size": 14, "unit": "px" }
+                }
+              },
+              {
+                "id": "stat_projects",
+                "elType": "widget",
+                "widgetType": "counter",
+                "settings": {
+                  "starting_number": 0,
+                  "ending_number": 50,
+                  "suffix": "+",
+                  "title": "Projects Delivered",
+                  "number_color": "#1B2F8A",
+                  "number_typography_font_family": "Outfit",
+                  "number_typography_font_size": { "size": 40, "unit": "px" },
+                  "number_typography_font_weight": "800",
+                  "title_color": "#5F6674",
+                  "title_typography_font_family": "Jost",
+                  "title_typography_font_size": { "size": 14, "unit": "px" }
+                }
+              },
+              {
+                "id": "stat_years",
+                "elType": "widget",
+                "widgetType": "counter",
+                "settings": {
+                  "starting_number": 0,
+                  "ending_number": 10,
+                  "suffix": "+",
+                  "title": "Years Experience",
+                  "number_color": "#1B2F8A",
+                  "number_typography_font_family": "Outfit",
+                  "number_typography_font_size": { "size": 40, "unit": "px" },
+                  "number_typography_font_weight": "800",
+                  "title_color": "#5F6674",
+                  "title_typography_font_family": "Jost",
+                  "title_typography_font_size": { "size": 14, "unit": "px" }
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "about_image_col",
+        "elType": "container",
+        "settings": {
+          "flex_direction": "column",
+          "width": { "size": 45, "unit": "%" },
+          "width_mobile": { "size": 100, "unit": "%" }
+        },
+        "elements": [
+          {
+            "id": "about_img",
+            "elType": "widget",
+            "widgetType": "image",
+            "settings": {
+              "image": { "url": "https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=800&q=80", "alt": "Aitemad Marketing Professional Team Meeting" },
+              "image_size": "full",
+              "width": { "size": 100, "unit": "%" },
+              "border_radius": { "top": "16", "right": "16", "bottom": "16", "left": "16", "unit": "px", "isLinked": true },
+              "box_shadow_box_shadow_type": "yes",
+              "box_shadow_box_shadow": { "horizontal": 0, "vertical": 24, "blur": 60, "spread": 0, "color": "rgba(27,47,138,0.18)" },
+              "animation": "fadeInRight"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "features_section",
+    "elType": "container",
+    "settings": {
+      "content_width": "boxed",
+      "flex_direction": "column",
+      "align_items": "center",
+      "background_background": "gradient",
+      "background_gradient_angle": { "size": 135, "unit": "deg" },
+      "background_color": "#0B163F",
+      "background_color_stop": { "size": 0, "unit": "%" },
+      "background_color_b": "#1B2F8A",
+      "background_color_b_stop": { "size": 100, "unit": "%" },
+      "padding": { "top": "100", "right": "40", "bottom": "100", "left": "40", "unit": "px", "isLinked": false },
+      "padding_mobile": { "top": "60", "right": "20", "bottom": "60", "left": "20", "unit": "px", "isLinked": false },
+      "_element_id": "features"
+    },
+    "elements": [
+      {
+        "id": "feat_label",
+        "elType": "widget",
+        "widgetType": "text-editor",
+        "settings": {
+          "editor": "<p style=\"font-family:Jost;font-size:13px;font-weight:600;color:rgba(255,255,255,0.6);text-transform:uppercase;letter-spacing:3px;text-align:center;\">Why Work With Us</p>"
+        }
+      },
+      {
+        "id": "feat_heading",
+        "elType": "widget",
+        "widgetType": "heading",
+        "settings": {
+          "title": "Why Choose Aitemad",
+          "header_size": "h2",
+          "align": "center",
+          "title_color": "#FFFFFF",
+          "typography_font_family": "Outfit",
+          "typography_font_size": { "size": 44, "unit": "px" },
+          "typography_font_size_mobile": { "size": 30, "unit": "px" },
+          "typography_font_weight": "700",
+          "margin": { "bottom": "64", "unit": "px", "isLinked": false },
+          "animation": "fadeInUp"
+        }
+      },
+      {
+        "id": "features_grid",
+        "elType": "container",
+        "settings": {
+          "flex_direction": "row",
+          "flex_wrap": "wrap",
+          "justify_content": "center",
+          "gap": { "size": 24, "unit": "px" },
+          "width": { "size": 100, "unit": "%" }
+        },
+        "elements": [
+          {
+            "id": "feat_1",
+            "elType": "container",
+            "settings": {
+              "flex_direction": "column",
+              "background_background": "classic",
+              "background_color": "rgba(255,255,255,0.06)",
+              "border_border": "solid",
+              "border_color": "rgba(255,255,255,0.10)",
+              "border_width": { "top": "1", "right": "1", "bottom": "1", "left": "1", "unit": "px", "isLinked": true },
+              "border_radius": { "top": "16", "right": "16", "bottom": "16", "left": "16", "unit": "px", "isLinked": true },
+              "padding": { "top": "40", "right": "32", "bottom": "40", "left": "32", "unit": "px", "isLinked": false },
+              "width": { "size": 30, "unit": "%" },
+              "width_tablet": { "size": 45, "unit": "%" },
+              "width_mobile": { "size": 100, "unit": "%" },
+              "hover_background_background": "classic",
+              "hover_background_color": "rgba(255,255,255,0.12)",
+              "transition_duration": 300,
+              "animation": "fadeInUp",
+              "animation_delay": 0
+            },
+            "elements": [
+              {
+                "id": "f1_icon",
+                "elType": "widget",
+                "widgetType": "icon",
+                "settings": {
+                  "icon": { "library": "fa-solid", "value": "fas fa-shield-alt" },
+                  "primary_color": "#FFFFFF",
+                  "size": { "size": 40, "unit": "px" },
+                  "margin": { "bottom": "20", "unit": "px", "isLinked": false }
+                }
+              },
+              {
+                "id": "f1_title",
+                "elType": "widget",
+                "widgetType": "heading",
+                "settings": {
+                  "title": "Verified Opportunities",
+                  "header_size": "h3",
+                  "title_color": "#FFFFFF",
+                  "typography_font_family": "Outfit",
+                  "typography_font_size": { "size": 20, "unit": "px" },
+                  "typography_font_weight": "600",
+                  "margin": { "bottom": "12", "unit": "px", "isLinked": false }
+                }
+              },
+              {
+                "id": "f1_desc",
+                "elType": "widget",
+                "widgetType": "text-editor",
+                "settings": {
+                  "editor": "<p style=\"font-family:Jost;font-size:15px;color:rgba(255,255,255,0.70);line-height:1.7;font-weight:300;\">Every project we list is thoroughly vetted for legal status, developer credibility, and market fundamentals before it reaches you.</p>"
+                }
+              }
+            ]
+          },
+          {
+            "id": "feat_2",
+            "elType": "container",
+            "settings": {
+              "flex_direction": "column",
+              "background_background": "classic",
+              "background_color": "rgba(255,255,255,0.06)",
+              "border_border": "solid",
+              "border_color": "rgba(255,255,255,0.10)",
+              "border_width": { "top": "1", "right": "1", "bottom": "1", "left": "1", "unit": "px", "isLinked": true },
+              "border_radius": { "top": "16", "right": "16", "bottom": "16", "left": "16", "unit": "px", "isLinked": true },
+              "padding": { "top": "40", "right": "32", "bottom": "40", "left": "32", "unit": "px", "isLinked": false },
+              "width": { "size": 30, "unit": "%" },
+              "width_tablet": { "size": 45, "unit": "%" },
+              "width_mobile": { "size": 100, "unit": "%" },
+              "hover_background_background": "classic",
+              "hover_background_color": "rgba(255,255,255,0.12)",
+              "transition_duration": 300,
+              "animation": "fadeInUp",
+              "animation_delay": 100
+            },
+            "elements": [
+              {
+                "id": "f2_icon",
+                "elType": "widget",
+                "widgetType": "icon",
+                "settings": {
+                  "icon": { "library": "fa-solid", "value": "fas fa-user-tie" },
+                  "primary_color": "#FFFFFF",
+                  "size": { "size": 40, "unit": "px" },
+                  "margin": { "bottom": "20", "unit": "px", "isLinked": false }
+                }
+              },
+              {
+                "id": "f2_title",
+                "elType": "widget",
+                "widgetType": "heading",
+                "settings": {
+                  "title": "Property Experts",
+                  "header_size": "h3",
+                  "title_color": "#FFFFFF",
+                  "typography_font_family": "Outfit",
+                  "typography_font_size": { "size": 20, "unit": "px" },
+                  "typography_font_weight": "600",
+                  "margin": { "bottom": "12", "unit": "px", "isLinked": false }
+                }
+              },
+              {
+                "id": "f2_desc",
+                "elType": "widget",
+                "widgetType": "text-editor",
+                "settings": {
+                  "editor": "<p style=\"font-family:Jost;font-size:15px;color:rgba(255,255,255,0.70);line-height:1.7;font-weight:300;\">Our team brings decades of combined experience in Karachi's real estate market — from DHA and Bahria to emerging investment zones.</p>"
+                }
+              }
+            ]
+          },
+          {
+            "id": "feat_3",
+            "elType": "container",
+            "settings": {
+              "flex_direction": "column",
+              "background_background": "classic",
+              "background_color": "rgba(255,255,255,0.06)",
+              "border_border": "solid",
+              "border_color": "rgba(255,255,255,0.10)",
+              "border_width": { "top": "1", "right": "1", "bottom": "1", "left": "1", "unit": "px", "isLinked": true },
+              "border_radius": { "top": "16", "right": "16", "bottom": "16", "left": "16", "unit": "px", "isLinked": true },
+              "padding": { "top": "40", "right": "32", "bottom": "40", "left": "32", "unit": "px", "isLinked": false },
+              "width": { "size": 30, "unit": "%" },
+              "width_tablet": { "size": 45, "unit": "%" },
+              "width_mobile": { "size": 100, "unit": "%" },
+              "hover_background_background": "classic",
+              "hover_background_color": "rgba(255,255,255,0.12)",
+              "transition_duration": 300,
+              "animation": "fadeInUp",
+              "animation_delay": 200
+            },
+            "elements": [
+              {
+                "id": "f3_icon",
+                "elType": "widget",
+                "widgetType": "icon",
+                "settings": {
+                  "icon": { "library": "fa-solid", "value": "fas fa-balance-scale" },
+                  "primary_color": "#FFFFFF",
+                  "size": { "size": 40, "unit": "px" },
+                  "margin": { "bottom": "20", "unit": "px", "isLinked": false }
+                }
+              },
+              {
+                "id": "f3_title",
+                "elType": "widget",
+                "widgetType": "heading",
+                "settings": {
+                  "title": "Legal Guidance",
+                  "header_size": "h3",
+                  "title_color": "#FFFFFF",
+                  "typography_font_family": "Outfit",
+                  "typography_font_size": { "size": 20, "unit": "px" },
+                  "typography_font_weight": "600",
+                  "margin": { "bottom": "12", "unit": "px", "isLinked": false }
+                }
+              },
+              {
+                "id": "f3_desc",
+                "elType": "widget",
+                "widgetType": "text-editor",
+                "settings": {
+                  "editor": "<p style=\"font-family:Jost;font-size:15px;color:rgba(255,255,255,0.70);line-height:1.7;font-weight:300;\">Navigate NOCs, title deeds, and sale agreements with confidence backed by our in-house legal advisors and compliance experts.</p>"
+                }
+              }
+            ]
+          },
+          {
+            "id": "feat_4",
+            "elType": "container",
+            "settings": {
+              "flex_direction": "column",
+              "background_background": "classic",
+              "background_color": "rgba(255,255,255,0.06)",
+              "border_border": "solid",
+              "border_color": "rgba(255,255,255,0.10)",
+              "border_width": { "top": "1", "right": "1", "bottom": "1", "left": "1", "unit": "px", "isLinked": true },
+              "border_radius": { "top": "16", "right": "16", "bottom": "16", "left": "16", "unit": "px", "isLinked": true },
+              "padding": { "top": "40", "right": "32", "bottom": "40", "left": "32", "unit": "px", "isLinked": false },
+              "width": { "size": 30, "unit": "%" },
+              "width_tablet": { "size": 45, "unit": "%" },
+              "width_mobile": { "size": 100, "unit": "%" },
+              "hover_background_background": "classic",
+              "hover_background_color": "rgba(255,255,255,0.12)",
+              "transition_duration": 300,
+              "animation": "fadeInUp",
+              "animation_delay": 300
+            },
+            "elements": [
+              {
+                "id": "f4_icon",
+                "elType": "widget",
+                "widgetType": "icon",
+                "settings": {
+                  "icon": { "library": "fa-solid", "value": "fas fa-chart-bar" },
+                  "primary_color": "#FFFFFF",
+                  "size": { "size": 40, "unit": "px" },
+                  "margin": { "bottom": "20", "unit": "px", "isLinked": false }
+                }
+              },
+              {
+                "id": "f4_title",
+                "elType": "widget",
+                "widgetType": "heading",
+                "settings": {
+                  "title": "Market Analysis",
+                  "header_size": "h3",
+                  "title_color": "#FFFFFF",
+                  "typography_font_family": "Outfit",
+                  "typography_font_size": { "size": 20, "unit": "px" },
+                  "typography_font_weight": "600",
+                  "margin": { "bottom": "12", "unit": "px", "isLinked": false }
+                }
+              },
+              {
+                "id": "f4_desc",
+                "elType": "widget",
+                "widgetType": "text-editor",
+                "settings": {
+                  "editor": "<p style=\"font-family:Jost;font-size:15px;color:rgba(255,255,255,0.70);line-height:1.7;font-weight:300;\">Data-driven reports on price trends, yield potential, and market movement so you always make decisions backed by facts, not guesswork.</p>"
+                }
+              }
+            ]
+          },
+          {
+            "id": "feat_5",
+            "elType": "container",
+            "settings": {
+              "flex_direction": "column",
+              "background_background": "classic",
+              "background_color": "rgba(255,255,255,0.06)",
+              "border_border": "solid",
+              "border_color": "rgba(255,255,255,0.10)",
+              "border_width": { "top": "1", "right": "1", "bottom": "1", "left": "1", "unit": "px", "isLinked": true },
+              "border_radius": { "top": "16", "right": "16", "bottom": "16", "left": "16", "unit": "px", "isLinked": true },
+              "padding": { "top": "40", "right": "32", "bottom": "40", "left": "32", "unit": "px", "isLinked": false },
+              "width": { "size": 30, "unit": "%" },
+              "width_tablet": { "size": 45, "unit": "%" },
+              "width_mobile": { "size": 100, "unit": "%" },
+              "hover_background_background": "classic",
+              "hover_background_color": "rgba(255,255,255,0.12)",
+              "transition_duration": 300,
+              "animation": "fadeInUp",
+              "animation_delay": 400
+            },
+            "elements": [
+              {
+                "id": "f5_icon",
+                "elType": "widget",
+                "widgetType": "icon",
+                "settings": {
+                  "icon": { "library": "fa-solid", "value": "fas fa-coins" },
+                  "primary_color": "#FFFFFF",
+                  "size": { "size": 40, "unit": "px" },
+                  "margin": { "bottom": "20", "unit": "px", "isLinked": false }
+                }
+              },
+              {
+                "id": "f5_title",
+                "elType": "widget",
+                "widgetType": "heading",
+                "settings": {
+                  "title": "Investment Planning",
+                  "header_size": "h3",
+                  "title_color": "#FFFFFF",
+                  "typography_font_family": "Outfit",
+                  "typography_font_size": { "size": 20, "unit": "px" },
+                  "typography_font_weight": "600",
+                  "margin": { "bottom": "12", "unit": "px", "isLinked": false }
+                }
+              },
+              {
+                "id": "f5_desc",
+                "elType": "widget",
+                "widgetType": "text-editor",
+                "settings": {
+                  "editor": "<p style=\"font-family:Jost;font-size:15px;color:rgba(255,255,255,0.70);line-height:1.7;font-weight:300;\">Custom investment roadmaps tailored to your budget, risk appetite, and financial goals — whether you're a first investor or seasoned portfolio builder.</p>"
+                }
+              }
+            ]
+          },
+          {
+            "id": "feat_6",
+            "elType": "container",
+            "settings": {
+              "flex_direction": "column",
+              "background_background": "classic",
+              "background_color": "rgba(255,255,255,0.06)",
+              "border_border": "solid",
+              "border_color": "rgba(255,255,255,0.10)",
+              "border_width": { "top": "1", "right": "1", "bottom": "1", "left": "1", "unit": "px", "isLinked": true },
+              "border_radius": { "top": "16", "right": "16", "bottom": "16", "left": "16", "unit": "px", "isLinked": true },
+              "padding": { "top": "40", "right": "32", "bottom": "40", "left": "32", "unit": "px", "isLinked": false },
+              "width": { "size": 30, "unit": "%" },
+              "width_tablet": { "size": 45, "unit": "%" },
+              "width_mobile": { "size": 100, "unit": "%" },
+              "hover_background_background": "classic",
+              "hover_background_color": "rgba(255,255,255,0.12)",
+              "transition_duration": 300,
+              "animation": "fadeInUp",
+              "animation_delay": 500
+            },
+            "elements": [
+              {
+                "id": "f6_icon",
+                "elType": "widget",
+                "widgetType": "icon",
+                "settings": {
+                  "icon": { "library": "fa-solid", "value": "fas fa-headset" },
+                  "primary_color": "#FFFFFF",
+                  "size": { "size": 40, "unit": "px" },
+                  "margin": { "bottom": "20", "unit": "px", "isLinked": false }
+                }
+              },
+              {
+                "id": "f6_title",
+                "elType": "widget",
+                "widgetType": "heading",
+                "settings": {
+                  "title": "Dedicated Support",
+                  "header_size": "h3",
+                  "title_color": "#FFFFFF",
+                  "typography_font_family": "Outfit",
+                  "typography_font_size": { "size": 20, "unit": "px" },
+                  "typography_font_weight": "600",
+                  "margin": { "bottom": "12", "unit": "px", "isLinked": false }
+                }
+              },
+              {
+                "id": "f6_desc",
+                "elType": "widget",
+                "widgetType": "text-editor",
+                "settings": {
+                  "editor": "<p style=\"font-family:Jost;font-size:15px;color:rgba(255,255,255,0.70);line-height:1.7;font-weight:300;\">A dedicated advisor is with you from the first viewing to the final handover, available via WhatsApp, call, or in-person meetings at our Karachi office.</p>"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "projects_section",
+    "elType": "container",
+    "settings": {
+      "content_width": "boxed",
+      "flex_direction": "column",
+      "align_items": "center",
+      "background_background": "classic",
+      "background_color": "#F4F6F9",
+      "padding": { "top": "100", "right": "40", "bottom": "100", "left": "40", "unit": "px", "isLinked": false },
+      "padding_mobile": { "top": "60", "right": "20", "bottom": "60", "left": "20", "unit": "px", "isLinked": false },
+      "_element_id": "projects"
+    },
+    "elements": [
+      {
+        "id": "proj_label",
+        "elType": "widget",
+        "widgetType": "text-editor",
+        "settings": {
+          "editor": "<p style=\"font-family:Jost;font-size:13px;font-weight:600;color:#1B2F8A;text-transform:uppercase;letter-spacing:3px;text-align:center;\">Our Portfolio</p>"
+        }
+      },
+      {
+        "id": "proj_heading",
+        "elType": "widget",
+        "widgetType": "heading",
+        "settings": {
+          "title": "Featured Projects",
+          "header_size": "h2",
+          "align": "center",
+          "title_color": "#0B163F",
+          "typography_font_family": "Outfit",
+          "typography_font_size": { "size": 44, "unit": "px" },
+          "typography_font_size_mobile": { "size": 30, "unit": "px" },
+          "typography_font_weight": "700",
+          "animation": "fadeInUp"
+        }
+      },
+      {
+        "id": "proj_sub",
+        "elType": "widget",
+        "widgetType": "heading",
+        "settings": {
+          "title": "Handpicked, verified, and investment-grade properties across Karachi and beyond.",
+          "header_size": "p",
+          "align": "center",
+          "title_color": "#5F6674",
+          "typography_font_family": "Jost",
+          "typography_font_size": { "size": 18, "unit": "px" },
+          "typography_font_size_mobile": { "size": 16, "unit": "px" },
+          "typography_font_weight": "300",
+          "margin": { "top": "12", "bottom": "48", "unit": "px", "isLinked": false }
+        }
+      },
+      {
+        "id": "proj_filters",
+        "elType": "container",
+        "settings": {
+          "flex_direction": "row",
+          "flex_wrap": "wrap",
+          "justify_content": "center",
+          "gap": { "size": 12, "unit": "px" },
+          "margin": { "bottom": "48", "unit": "px", "isLinked": false }
+        },
+        "elements": [
+          {
+            "id": "filter_all",
+            "elType": "widget",
+            "widgetType": "button",
+            "settings": {
+              "text": "All Projects",
+              "background_color": "#1B2F8A",
+              "button_text_color": "#FFFFFF",
+              "border_radius": { "top": "40", "right": "40", "bottom": "40", "left": "40", "unit": "px", "isLinked": true },
+              "padding": { "top": "10", "right": "24", "bottom": "10", "left": "24", "unit": "px", "isLinked": false },
+              "typography_font_family": "Jost",
+              "typography_font_size": { "size": 14, "unit": "px" },
+              "typography_font_weight": "500"
+            }
+          },
+          {
+            "id": "filter_resi",
+            "elType": "widget",
+            "widgetType": "button",
+            "settings": {
+              "text": "Residential",
+              "background_color": "#FFFFFF",
+              "button_text_color": "#1B2F8A",
+              "border_border": "solid",
+              "border_color": "rgba(27,47,138,0.25)",
+              "border_width": { "top": "1", "right": "1", "bottom": "1", "left": "1", "unit": "px", "isLinked": true },
+              "hover_color": "#FFFFFF",
+              "button_background_hover_color": "#1B2F8A",
+              "border_radius": { "top": "40", "right": "40", "bottom": "40", "left": "40", "unit": "px", "isLinked": true },
+              "padding": { "top": "10", "right": "24", "bottom": "10", "left": "24", "unit": "px", "isLinked": false },
+              "typography_font_family": "Jost",
+              "typography_font_size": { "size": 14, "unit": "px" },
+              "typography_font_weight": "500"
+            }
+          },
+          {
+            "id": "filter_comm",
+            "elType": "widget",
+            "widgetType": "button",
+            "settings": {
+              "text": "Commercial",
+              "background_color": "#FFFFFF",
+              "button_text_color": "#1B2F8A",
+              "border_border": "solid",
+              "border_color": "rgba(27,47,138,0.25)",
+              "border_width": { "top": "1", "right": "1", "bottom": "1", "left": "1", "unit": "px", "isLinked": true },
+              "hover_color": "#FFFFFF",
+              "button_background_hover_color": "#1B2F8A",
+              "border_radius": { "top": "40", "right": "40", "bottom": "40", "left": "40", "unit": "px", "isLinked": true },
+              "padding": { "top": "10", "right": "24", "bottom": "10", "left": "24", "unit": "px", "isLinked": false },
+              "typography_font_family": "Jost",
+              "typography_font_size": { "size": 14, "unit": "px" },
+              "typography_font_weight": "500"
+            }
+          },
+          {
+            "id": "filter_inv",
+            "elType": "widget",
+            "widgetType": "button",
+            "settings": {
+              "text": "Investment",
+              "background_color": "#FFFFFF",
+              "button_text_color": "#1B2F8A",
+              "border_border": "solid",
+              "border_color": "rgba(27,47,138,0.25)",
+              "border_width": { "top": "1", "right": "1", "bottom": "1", "left": "1", "unit": "px", "isLinked": true },
+              "hover_color": "#FFFFFF",
+              "button_background_hover_color": "#1B2F8A",
+              "border_radius": { "top": "40", "right": "40", "bottom": "40", "left": "40", "unit": "px", "isLinked": true },
+              "padding": { "top": "10", "right": "24", "bottom": "10", "left": "24", "unit": "px", "isLinked": false },
+              "typography_font_family": "Jost",
+              "typography_font_size": { "size": 14, "unit": "px" },
+              "typography_font_weight": "500"
+            }
+          },
+          {
+            "id": "filter_ready",
+            "elType": "widget",
+            "widgetType": "button",
+            "settings": {
+              "text": "Ready Possession",
+              "background_color": "#FFFFFF",
+              "button_text_color": "#1B2F8A",
+              "border_border": "solid",
+              "border_color": "rgba(27,47,138,0.25)",
+              "border_width": { "top": "1", "right": "1", "bottom": "1", "left": "1", "unit": "px", "isLinked": true },
+              "hover_color": "#FFFFFF",
+              "button_background_hover_color": "#1B2F8A",
+              "border_radius": { "top": "40", "right": "40", "bottom": "40", "left": "40", "unit": "px", "isLinked": true },
+              "padding": { "top": "10", "right": "24", "bottom": "10", "left": "24", "unit": "px", "isLinked": false },
+              "typography_font_family": "Jost",
+              "typography_font_size": { "size": 14, "unit": "px" },
+              "typography_font_weight": "500"
+            }
+          }
+        ]
+      },
+      {
+        "id": "projects_grid",
+        "elType": "container",
+        "settings": {
+          "flex_direction": "row",
+          "flex_wrap": "wrap",
+          "justify_content": "center",
+          "gap": { "size": 28, "unit": "px" },
+          "width": { "size": 100, "unit": "%" }
+        },
+        "elements": [
+          {
+            "id": "proj_card_1",
+            "elType": "container",
+            "settings": {
+              "flex_direction": "column",
+              "background_background": "classic",
+              "background_color": "#FFFFFF",
+              "border_radius": { "top": "16", "right": "16", "bottom": "16", "left": "16", "unit": "px", "isLinked": true },
+              "box_shadow_box_shadow_type": "yes",
+              "box_shadow_box_shadow": { "horizontal": 0, "vertical": 8, "blur": 32, "spread": 0, "color": "rgba(27,47,138,0.10)" },
+              "width": { "size": 30, "unit": "%" },
+              "width_tablet": { "size": 45, "unit": "%" },
+              "width_mobile": { "size": 100, "unit": "%" },
+              "overflow": "hidden",
+              "transition_duration": 300,
+              "animation": "fadeInUp",
+              "animation_delay": 0
+            },
+            "elements": [
+              {
+                "id": "p1_img_wrap",
+                "elType": "container",
+                "settings": {
+                  "background_background": "classic",
+                  "background_image": { "url": "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=600&q=80", "alt": "Marina Bay Residences" },
+                  "background_position": "center center",
+                  "background_size": "cover",
+                  "min_height": { "size": 220, "unit": "px" },
+                  "padding": { "top": "16", "right": "16", "bottom": "16", "left": "16", "unit": "px", "isLinked": false },
+                  "justify_content": "flex-end"
+                },
+                "elements": [
+                  {
+                    "id": "p1_status",
+                    "elType": "widget",
+                    "widgetType": "text-editor",
+                    "settings": {
+                      "editor": "<span style=\"background:#25D366;color:#fff;padding:4px 14px;border-radius:40px;font-family:Jost;font-size:12px;font-weight:600;\">Under Development</span>"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "p1_content",
+                "elType": "container",
+                "settings": {
+                  "flex_direction": "column",
+                  "padding": { "top": "24", "right": "24", "bottom": "24", "left": "24", "unit": "px", "isLinked": false },
+                  "gap": { "size": 12, "unit": "px" }
+                },
+                "elements": [
+                  {
+                    "id": "p1_loc",
+                    "elType": "widget",
+                    "widgetType": "text-editor",
+                    "settings": {
+                      "editor": "<p style=\"font-family:Jost;font-size:13px;color:#1B2F8A;font-weight:500;\">&#128205; DHA Phase 8, Karachi</p>"
+                    }
+                  },
+                  {
+                    "id": "p1_name",
+                    "elType": "widget",
+                    "widgetType": "heading",
+                    "settings": {
+                      "title": "Marina Bay Residences",
+                      "header_size": "h3",
+                      "title_color": "#0B163F",
+                      "typography_font_family": "Outfit",
+                      "typography_font_size": { "size": 20, "unit": "px" },
+                      "typography_font_weight": "700"
+                    }
+                  },
+                  {
+                    "id": "p1_badges",
+                    "elType": "container",
+                    "settings": {
+                      "flex_direction": "row",
+                      "flex_wrap": "wrap",
+                      "gap": { "size": 8, "unit": "px" }
+                    },
+                    "elements": [
+                      {
+                        "id": "p1_roi",
+                        "elType": "widget",
+                        "widgetType": "text-editor",
+                        "settings": {
+                          "editor": "<span style=\"background:#F4F6F9;color:#1B2F8A;padding:4px 12px;border-radius:40px;font-family:Jost;font-size:12px;font-weight:600;\">ROI: 18-22% p.a.</span>"
+                        }
+                      },
+                      {
+                        "id": "p1_plan",
+                        "elType": "widget",
+                        "widgetType": "text-editor",
+                        "settings": {
+                          "editor": "<span style=\"background:#F4F6F9;color:#5F6674;padding:4px 12px;border-radius:40px;font-family:Jost;font-size:12px;font-weight:500;\">3-Year Payment Plan</span>"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "p1_btn",
+                    "elType": "widget",
+                    "widgetType": "button",
+                    "settings": {
+                      "text": "View Details",
+                      "link": { "url": "#contact" },
+                      "background_color": "transparent",
+                      "button_text_color": "#1B2F8A",
+                      "border_border": "solid",
+                      "border_color": "#1B2F8A",
+                      "border_width": { "top": "2", "right": "2", "bottom": "2", "left": "2", "unit": "px", "isLinked": true },
+                      "hover_color": "#FFFFFF",
+                      "button_background_hover_color": "#1B2F8A",
+                      "border_radius": { "top": "8", "right": "8", "bottom": "8", "left": "8", "unit": "px", "isLinked": true },
+                      "padding": { "top": "12", "right": "24", "bottom": "12", "left": "24", "unit": "px", "isLinked": false },
+                      "typography_font_family": "Jost",
+                      "typography_font_weight": "600",
+                      "width": { "size": 100, "unit": "%" }
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "proj_card_2",
+            "elType": "container",
+            "settings": {
+              "flex_direction": "column",
+              "background_background": "classic",
+              "background_color": "#FFFFFF",
+              "border_radius": { "top": "16", "right": "16", "bottom": "16", "left": "16", "unit": "px", "isLinked": true },
+              "box_shadow_box_shadow_type": "yes",
+              "box_shadow_box_shadow": { "horizontal": 0, "vertical": 8, "blur": 32, "spread": 0, "color": "rgba(27,47,138,0.10)" },
+              "width": { "size": 30, "unit": "%" },
+              "width_tablet": { "size": 45, "unit": "%" },
+              "width_mobile": { "size": 100, "unit": "%" },
+              "overflow": "hidden",
+              "transition_duration": 300,
+              "animation": "fadeInUp",
+              "animation_delay": 100
+            },
+            "elements": [
+              {
+                "id": "p2_img_wrap",
+                "elType": "container",
+                "settings": {
+                  "background_background": "classic",
+                  "background_image": { "url": "https://images.unsplash.com/photo-1486325212027-8081e485255e?w=600&q=80", "alt": "Business Hub Tower" },
+                  "background_position": "center center",
+                  "background_size": "cover",
+                  "min_height": { "size": 220, "unit": "px" },
+                  "padding": { "top": "16", "right": "16", "bottom": "16", "left": "16", "unit": "px", "isLinked": false },
+                  "justify_content": "flex-end"
+                },
+                "elements": [
+                  {
+                    "id": "p2_status",
+                    "elType": "widget",
+                    "widgetType": "text-editor",
+                    "settings": {
+                      "editor": "<span style=\"background:#1B2F8A;color:#fff;padding:4px 14px;border-radius:40px;font-family:Jost;font-size:12px;font-weight:600;\">Ready Possession</span>"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "p2_content",
+                "elType": "container",
+                "settings": {
+                  "flex_direction": "column",
+                  "padding": { "top": "24", "right": "24", "bottom": "24", "left": "24", "unit": "px", "isLinked": false },
+                  "gap": { "size": 12, "unit": "px" }
+                },
+                "elements": [
+                  {
+                    "id": "p2_loc",
+                    "elType": "widget",
+                    "widgetType": "text-editor",
+                    "settings": {
+                      "editor": "<p style=\"font-family:Jost;font-size:13px;color:#1B2F8A;font-weight:500;\">&#128205; Clifton Block 9, Karachi</p>"
+                    }
+                  },
+                  {
+                    "id": "p2_name",
+                    "elType": "widget",
+                    "widgetType": "heading",
+                    "settings": {
+                      "title": "Business Hub Tower",
+                      "header_size": "h3",
+                      "title_color": "#0B163F",
+                      "typography_font_family": "Outfit",
+                      "typography_font_size": { "size": 20, "unit": "px" },
+                      "typography_font_weight": "700"
+                    }
+                  },
+                  {
+                    "id": "p2_badges",
+                    "elType": "container",
+                    "settings": {
+                      "flex_direction": "row",
+                      "flex_wrap": "wrap",
+                      "gap": { "size": 8, "unit": "px" }
+                    },
+                    "elements": [
+                      {
+                        "id": "p2_roi",
+                        "elType": "widget",
+                        "widgetType": "text-editor",
+                        "settings": {
+                          "editor": "<span style=\"background:#F4F6F9;color:#1B2F8A;padding:4px 12px;border-radius:40px;font-family:Jost;font-size:12px;font-weight:600;\">ROI: 25-30% p.a.</span>"
+                        }
+                      },
+                      {
+                        "id": "p2_plan",
+                        "elType": "widget",
+                        "widgetType": "text-editor",
+                        "settings": {
+                          "editor": "<span style=\"background:#F4F6F9;color:#5F6674;padding:4px 12px;border-radius:40px;font-family:Jost;font-size:12px;font-weight:500;\">Full Payment</span>"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "p2_btn",
+                    "elType": "widget",
+                    "widgetType": "button",
+                    "settings": {
+                      "text": "View Details",
+                      "link": { "url": "#contact" },
+                      "background_color": "transparent",
+                      "button_text_color": "#1B2F8A",
+                      "border_border": "solid",
+                      "border_color": "#1B2F8A",
+                      "border_width": { "top": "2", "right": "2", "bottom": "2", "left": "2", "unit": "px", "isLinked": true },
+                      "hover_color": "#FFFFFF",
+                      "button_background_hover_color": "#1B2F8A",
+                      "border_radius": { "top": "8", "right": "8", "bottom": "8", "left": "8", "unit": "px", "isLinked": true },
+                      "padding": { "top": "12", "right": "24", "bottom": "12", "left": "24", "unit": "px", "isLinked": false },
+                      "typography_font_family": "Jost",
+                      "typography_font_weight": "600",
+                      "width": { "size": 100, "unit": "%" }
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "proj_card_3",
+            "elType": "container",
+            "settings": {
+              "flex_direction": "column",
+              "background_background": "classic",
+              "background_color": "#FFFFFF",
+              "border_radius": { "top": "16", "right": "16", "bottom": "16", "left": "16", "unit": "px", "isLinked": true },
+              "box_shadow_box_shadow_type": "yes",
+              "box_shadow_box_shadow": { "horizontal": 0, "vertical": 8, "blur": 32, "spread": 0, "color": "rgba(27,47,138,0.10)" },
+              "width": { "size": 30, "unit": "%" },
+              "width_tablet": { "size": 45, "unit": "%" },
+              "width_mobile": { "size": 100, "unit": "%" },
+              "overflow": "hidden",
+              "transition_duration": 300,
+              "animation": "fadeInUp",
+              "animation_delay": 200
+            },
+            "elements": [
+              {
+                "id": "p3_img_wrap",
+                "elType": "container",
+                "settings": {
+                  "background_background": "classic",
+                  "background_image": { "url": "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=600&q=80", "alt": "Green Valley Villas" },
+                  "background_position": "center center",
+                  "background_size": "cover",
+                  "min_height": { "size": 220, "unit": "px" },
+                  "padding": { "top": "16", "right": "16", "bottom": "16", "left": "16", "unit": "px", "isLinked": false },
+                  "justify_content": "flex-end"
+                },
+                "elements": [
+                  {
+                    "id": "p3_status",
+                    "elType": "widget",
+                    "widgetType": "text-editor",
+                    "settings": {
+                      "editor": "<span style=\"background:#F4A017;color:#fff;padding:4px 14px;border-radius:40px;font-family:Jost;font-size:12px;font-weight:600;\">Pre-Launch</span>"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "p3_content",
+                "elType": "container",
+                "settings": {
+                  "flex_direction": "column",
+                  "padding": { "top": "24", "right": "24", "bottom": "24", "left": "24", "unit": "px", "isLinked": false },
+                  "gap": { "size": 12, "unit": "px" }
+                },
+                "elements": [
+                  {
+                    "id": "p3_loc",
+                    "elType": "widget",
+                    "widgetType": "text-editor",
+                    "settings": {
+                      "editor": "<p style=\"font-family:Jost;font-size:13px;color:#1B2F8A;font-weight:500;\">&#128205; Bahria Town Karachi</p>"
+                    }
+                  },
+                  {
+                    "id": "p3_name",
+                    "elType": "widget",
+                    "widgetType": "heading",
+                    "settings": {
+                      "title": "Green Valley Villas",
+                      "header_size": "h3",
+                      "title_color": "#0B163F",
+                      "typography_font_family": "Outfit",
+                      "typography_font_size": { "size": 20, "unit": "px" },
+                      "typography_font_weight": "700"
+                    }
+                  },
+                  {
+                    "id": "p3_badges",
+                    "elType": "container",
+                    "settings": {
+                      "flex_direction": "row",
+                      "flex_wrap": "wrap",
+                      "gap": { "size": 8, "unit": "px" }
+                    },
+                    "elements": [
+                      {
+                        "id": "p3_roi",
+                        "elType": "widget",
+                        "widgetType": "text-editor",
+                        "settings": {
+                          "editor": "<span style=\"background:#F4F6F9;color:#1B2F8A;padding:4px 12px;border-radius:40px;font-family:Jost;font-size:12px;font-weight:600;\">ROI: 20-25% p.a.</span>"
+                        }
+                      },
+                      {
+                        "id": "p3_plan",
+                        "elType": "widget",
+                        "widgetType": "text-editor",
+                        "settings": {
+                          "editor": "<span style=\"background:#F4F6F9;color:#5F6674;padding:4px 12px;border-radius:40px;font-family:Jost;font-size:12px;font-weight:500;\">5-Year Easy Installments</span>"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "p3_btn",
+                    "elType": "widget",
+                    "widgetType": "button",
+                    "settings": {
+                      "text": "View Details",
+                      "link": { "url": "#contact" },
+                      "background_color": "transparent",
+                      "button_text_color": "#1B2F8A",
+                      "border_border": "solid",
+                      "border_color": "#1B2F8A",
+                      "border_width": { "top": "2", "right": "2", "bottom": "2", "left": "2", "unit": "px", "isLinked": true },
+                      "hover_color": "#FFFFFF",
+                      "button_background_hover_color": "#1B2F8A",
+                      "border_radius": { "top": "8", "right": "8", "bottom": "8", "left": "8", "unit": "px", "isLinked": true },
+                      "padding": { "top": "12", "right": "24", "bottom": "12", "left": "24", "unit": "px", "isLinked": false },
+                      "typography_font_family": "Jost",
+                      "typography_font_weight": "600",
+                      "width": { "size": 100, "unit": "%" }
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "calculator_section",
+    "elType": "container",
+    "settings": {
+      "content_width": "boxed",
+      "flex_direction": "row",
+      "flex_direction_mobile": "column",
+      "align_items": "center",
+      "gap": { "size": 80, "unit": "px" },
+      "gap_mobile": { "size": 48, "unit": "px" },
+      "background_background": "classic",
+      "background_color": "#0B163F",
+      "padding": { "top": "100", "right": "40", "bottom": "100", "left": "40", "unit": "px", "isLinked": false },
+      "padding_mobile": { "top": "60", "right": "20", "bottom": "60", "left": "20", "unit": "px", "isLinked": false },
+      "_element_id": "calculator"
+    },
+    "elements": [
+      {
+        "id": "calc_text_col",
+        "elType": "container",
+        "settings": {
+          "flex_direction": "column",
+          "width": { "size": 45, "unit": "%" },
+          "width_mobile": { "size": 100, "unit": "%" },
+          "gap": { "size": 24, "unit": "px" }
+        },
+        "elements": [
+          {
+            "id": "calc_label",
+            "elType": "widget",
+            "widgetType": "text-editor",
+            "settings": {
+              "editor": "<p style=\"font-family:Jost;font-size:13px;font-weight:600;color:rgba(255,255,255,0.5);text-transform:uppercase;letter-spacing:3px;\">ROI Calculator</p>"
+            }
+          },
+          {
+            "id": "calc_heading",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+              "title": "Calculate Your Investment Returns",
+              "header_size": "h2",
+              "title_color": "#FFFFFF",
+              "typography_font_family": "Outfit",
+              "typography_font_size": { "size": 40, "unit": "px" },
+              "typography_font_size_mobile": { "size": 28, "unit": "px" },
+              "typography_font_weight": "700",
+              "animation": "fadeInLeft"
+            }
+          },
+          {
+            "id": "calc_body",
+            "elType": "widget",
+            "widgetType": "text-editor",
+            "settings": {
+              "editor": "<p style=\"font-family:Jost;font-size:17px;color:rgba(255,255,255,0.70);line-height:1.8;font-weight:300;\">Karachi's real estate market has delivered consistent 15–30% annual returns over the past decade. Use our calculator to see what your investment could grow to — then speak to an advisor to make it real.</p>"
+            }
+          },
+          {
+            "id": "calc_features",
+            "elType": "widget",
+            "widgetType": "text-editor",
+            "settings": {
+              "editor": "<ul style=\"list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:12px;\"><li style=\"display:flex;align-items:center;gap:12px;font-family:Jost;color:rgba(255,255,255,0.80);font-size:15px;\"><span style=\"color:#25D366;font-size:18px;\">&#10003;</span> Data-driven return projections</li><li style=\"display:flex;align-items:center;gap:12px;font-family:Jost;color:rgba(255,255,255,0.80);font-size:15px;\"><span style=\"color:#25D366;font-size:18px;\">&#10003;</span> Based on real Karachi market data</li><li style=\"display:flex;align-items:center;gap:12px;font-family:Jost;color:rgba(255,255,255,0.80);font-size:15px;\"><span style=\"color:#25D366;font-size:18px;\">&#10003;</span> Personalized advisor follow-up</li></ul>"
+            }
+          }
+        ]
+      },
+      {
+        "id": "calc_form_col",
+        "elType": "container",
+        "settings": {
+          "flex_direction": "column",
+          "background_background": "classic",
+          "background_color": "#FFFFFF",
+          "border_radius": { "top": "20", "right": "20", "bottom": "20", "left": "20", "unit": "px", "isLinked": true },
+          "padding": { "top": "48", "right": "48", "bottom": "48", "left": "48", "unit": "px", "isLinked": false },
+          "padding_mobile": { "top": "32", "right": "24", "bottom": "32", "left": "24", "unit": "px", "isLinked": false },
+          "width": { "size": 50, "unit": "%" },
+          "width_mobile": { "size": 100, "unit": "%" },
+          "gap": { "size": 20, "unit": "px" }
+        },
+        "elements": [
+          {
+            "id": "calc_form_title",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+              "title": "Get Your Free ROI Report",
+              "header_size": "h3",
+              "title_color": "#0B163F",
+              "typography_font_family": "Outfit",
+              "typography_font_size": { "size": 24, "unit": "px" },
+              "typography_font_weight": "700",
+              "margin": { "bottom": "8", "unit": "px", "isLinked": false }
+            }
+          },
+          {
+            "id": "calc_form",
+            "elType": "widget",
+            "widgetType": "form",
+            "settings": {
+              "form_name": "ROI Calculator Lead",
+              "form_fields": [
+                {
+                  "field_type": "text",
+                  "field_label": "Your Full Name",
+                  "field_placeholder": "Ahmad Ali",
+                  "required": "yes",
+                  "width": "100",
+                  "field_options": "",
+                  "_id": "calc_name"
+                },
+                {
+                  "field_type": "tel",
+                  "field_label": "WhatsApp / Phone Number",
+                  "field_placeholder": "0325 5822254",
+                  "required": "yes",
+                  "width": "100",
+                  "_id": "calc_phone"
+                },
+                {
+                  "field_type": "email",
+                  "field_label": "Email Address",
+                  "field_placeholder": "ahmad@example.com",
+                  "required": "yes",
+                  "width": "100",
+                  "_id": "calc_email"
+                },
+                {
+                  "field_type": "select",
+                  "field_label": "Investment Budget",
+                  "required": "yes",
+                  "width": "100",
+                  "field_options": "PKR 25 Lakh – 50 Lakh|PKR 50 Lakh – 1 Crore|PKR 1 Crore – 3 Crore|PKR 3 Crore – 5 Crore|PKR 5 Crore+",
+                  "_id": "calc_budget"
+                },
+                {
+                  "field_type": "select",
+                  "field_label": "Investment Duration",
+                  "required": "yes",
+                  "width": "100",
+                  "field_options": "1 Year|2 Years|3 Years|5 Years|7+ Years",
+                  "_id": "calc_duration"
+                }
+              ],
+              "submit_button": {
+                "text": "Calculate My Returns",
+                "size": "xl",
+                "background_color": "#1B2F8A",
+                "button_text_color": "#FFFFFF",
+                "border_radius": { "top": "8", "right": "8", "bottom": "8", "left": "8", "unit": "px", "isLinked": true },
+                "typography_font_family": "Jost",
+                "typography_font_weight": "600",
+                "width": "100"
+              },
+              "label_typography_font_family": "Jost",
+              "label_typography_font_weight": "500",
+              "label_color": "#0B163F",
+              "input_border_radius": { "top": "8", "right": "8", "bottom": "8", "left": "8", "unit": "px", "isLinked": true },
+              "input_border_color": "rgba(27,47,138,0.20)",
+              "input_focus_border_color": "#1B2F8A",
+              "success_message": "Your ROI report is on its way! An advisor will contact you within 24 hours."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "finder_section",
+    "elType": "container",
+    "settings": {
+      "content_width": "boxed",
+      "flex_direction": "column",
+      "align_items": "center",
+      "background_background": "classic",
+      "background_color": "#FFFFFF",
+      "padding": { "top": "100", "right": "40", "bottom": "100", "left": "40", "unit": "px", "isLinked": false },
+      "padding_mobile": { "top": "60", "right": "20", "bottom": "60", "left": "20", "unit": "px", "isLinked": false },
+      "_element_id": "finder"
+    },
+    "elements": [
+      {
+        "id": "finder_label",
+        "elType": "widget",
+        "widgetType": "text-editor",
+        "settings": {
+          "editor": "<p style=\"font-family:Jost;font-size:13px;font-weight:600;color:#1B2F8A;text-transform:uppercase;letter-spacing:3px;text-align:center;\">Property Search</p>"
+        }
+      },
+      {
+        "id": "finder_heading",
+        "elType": "widget",
+        "widgetType": "heading",
+        "settings": {
+          "title": "Find Your Dream Property",
+          "header_size": "h2",
+          "align": "center",
+          "title_color": "#0B163F",
+          "typography_font_family": "Outfit",
+          "typography_font_size": { "size": 44, "unit": "px" },
+          "typography_font_size_mobile": { "size": 30, "unit": "px" },
+          "typography_font_weight": "700",
+          "animation": "fadeInUp"
+        }
+      },
+      {
+        "id": "finder_form_wrap",
+        "elType": "container",
+        "settings": {
+          "flex_direction": "column",
+          "background_background": "classic",
+          "background_color": "#FFFFFF",
+          "border_radius": { "top": "20", "right": "20", "bottom": "20", "left": "20", "unit": "px", "isLinked": true },
+          "box_shadow_box_shadow_type": "yes",
+          "box_shadow_box_shadow": { "horizontal": 0, "vertical": 24, "blur": 80, "spread": 0, "color": "rgba(27,47,138,0.12)" },
+          "border_border": "solid",
+          "border_color": "rgba(27,47,138,0.08)",
+          "border_width": { "top": "1", "right": "1", "bottom": "1", "left": "1", "unit": "px", "isLinked": true },
+          "padding": { "top": "48", "right": "48", "bottom": "48", "left": "48", "unit": "px", "isLinked": false },
+          "padding_mobile": { "top": "32", "right": "20", "bottom": "32", "left": "20", "unit": "px", "isLinked": false },
+          "width": { "size": 100, "unit": "%" },
+          "margin": { "top": "48", "unit": "px", "isLinked": false }
+        },
+        "elements": [
+          {
+            "id": "finder_form",
+            "elType": "widget",
+            "widgetType": "form",
+            "settings": {
+              "form_name": "Property Finder",
+              "form_fields": [
+                {
+                  "field_type": "select",
+                  "field_label": "Location / Area",
+                  "required": "no",
+                  "width": "33",
+                  "width_mobile": "100",
+                  "field_options": "DHA Karachi|Bahria Town Karachi|Clifton|Defence|Gulshan-e-Iqbal|PECHS|North Nazimabad|Scheme 33|Malir Town",
+                  "_id": "finder_loc"
+                },
+                {
+                  "field_type": "select",
+                  "field_label": "Budget Range",
+                  "required": "no",
+                  "width": "33",
+                  "width_mobile": "100",
+                  "field_options": "Under PKR 50 Lakh|PKR 50L – 1 Crore|PKR 1–3 Crore|PKR 3–5 Crore|PKR 5 Crore+",
+                  "_id": "finder_budget"
+                },
+                {
+                  "field_type": "select",
+                  "field_label": "Property Type",
+                  "required": "no",
+                  "width": "33",
+                  "width_mobile": "100",
+                  "field_options": "Apartment|Villa / Bungalow|Plot|Commercial Office|Shop / Retail|Warehouse",
+                  "_id": "finder_type"
+                }
+              ],
+              "submit_button": {
+                "text": "Search Properties",
+                "icon": { "library": "fa-solid", "value": "fas fa-search" },
+                "icon_align": "left",
+                "size": "xl",
+                "background_color": "#1B2F8A",
+                "button_text_color": "#FFFFFF",
+                "hover_color": "#FFFFFF",
+                "button_background_hover_color": "#0B163F",
+                "border_radius": { "top": "8", "right": "8", "bottom": "8", "left": "8", "unit": "px", "isLinked": true },
+                "typography_font_family": "Jost",
+                "typography_font_weight": "600",
+                "width": "auto"
+              },
+              "label_typography_font_family": "Jost",
+              "label_typography_font_weight": "500",
+              "label_color": "#0B163F",
+              "input_border_radius": { "top": "8", "right": "8", "bottom": "8", "left": "8", "unit": "px", "isLinked": true },
+              "input_border_color": "rgba(27,47,138,0.20)",
+              "input_focus_border_color": "#1B2F8A"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "testimonials_section",
+    "elType": "container",
+    "settings": {
+      "content_width": "boxed",
+      "flex_direction": "column",
+      "align_items": "center",
+      "background_background": "classic",
+      "background_color": "#F4F6F9",
+      "padding": { "top": "100", "right": "40", "bottom": "100", "left": "40", "unit": "px", "isLinked": false },
+      "padding_mobile": { "top": "60", "right": "20", "bottom": "60", "left": "20", "unit": "px", "isLinked": false },
+      "_element_id": "testimonials"
+    },
+    "elements": [
+      {
+        "id": "testi_label",
+        "elType": "widget",
+        "widgetType": "text-editor",
+        "settings": {
+          "editor": "<p style=\"font-family:Jost;font-size:13px;font-weight:600;color:#1B2F8A;text-transform:uppercase;letter-spacing:3px;text-align:center;\">Client Stories</p>"
+        }
+      },
+      {
+        "id": "testi_heading",
+        "elType": "widget",
+        "widgetType": "heading",
+        "settings": {
+          "title": "What Our Clients Say",
+          "header_size": "h2",
+          "align": "center",
+          "title_color": "#0B163F",
+          "typography_font_family": "Outfit",
+          "typography_font_size": { "size": 44, "unit": "px" },
+          "typography_font_size_mobile": { "size": 30, "unit": "px" },
+          "typography_font_weight": "700",
+          "margin": { "bottom": "64", "unit": "px", "isLinked": false },
+          "animation": "fadeInUp"
+        }
+      },
+      {
+        "id": "testi_carousel",
+        "elType": "widget",
+        "widgetType": "testimonial-carousel",
+        "settings": {
+          "slides_per_view": 3,
+          "slides_per_view_tablet": 2,
+          "slides_per_view_mobile": 1,
+          "autoplay": "yes",
+          "autoplay_speed": 5000,
+          "infinite": "yes",
+          "speed": 600,
+          "navigation": "arrows",
+          "pagination": "bullets",
+          "gap": { "size": 24, "unit": "px" },
+          "slides": [
+            {
+              "content": "Aitemad helped me close on my first DHA apartment in under 3 weeks. Their legal team handled everything and I got a better price than I expected. Highly recommend to anyone serious about investing.",
+              "image": { "url": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&q=80", "alt": "Usman Tariq" },
+              "name": "Usman Tariq",
+              "title": "Real Estate Investor",
+              "rating": 5,
+              "_id": "t1"
+            },
+            {
+              "content": "As an overseas Pakistani, I was nervous about investing remotely. Aitemad's team walked me through every step, video-called me for each update, and delivered beyond my expectations.",
+              "image": { "url": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&q=80", "alt": "Fatima Noor" },
+              "name": "Fatima Noor",
+              "title": "Overseas Pakistani, UK",
+              "rating": 5,
+              "_id": "t2"
+            },
+            {
+              "content": "I sold my old property through Aitemad in just 18 days at market-best price. Their marketing and negotiation skills are second to none. Will definitely use them again.",
+              "image": { "url": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80", "alt": "Bilal Malik" },
+              "name": "Bilal Malik",
+              "title": "Property Seller, PECHS",
+              "rating": 5,
+              "_id": "t3"
+            },
+            {
+              "content": "The investment calculator wasn't just a gimmick — my actual ROI has tracked almost exactly to what they projected. These people know the Karachi market deeply.",
+              "image": { "url": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&q=80", "alt": "Imran Hussain" },
+              "name": "Imran Hussain",
+              "title": "Commercial Investor",
+              "rating": 5,
+              "_id": "t4"
+            }
+          ],
+          "slide_background_color": "#FFFFFF",
+          "slide_border_radius": { "top": "16", "right": "16", "bottom": "16", "left": "16", "unit": "px", "isLinked": true },
+          "slide_box_shadow": { "horizontal": 0, "vertical": 8, "blur": 32, "spread": 0, "color": "rgba(27,47,138,0.10)" },
+          "slide_padding": { "top": "40", "right": "32", "bottom": "40", "left": "32", "unit": "px", "isLinked": false },
+          "content_color": "#5F6674",
+          "content_typography_font_family": "Jost",
+          "content_typography_font_size": { "size": 16, "unit": "px" },
+          "content_typography_font_weight": "300",
+          "content_typography_line_height": { "size": 1.75, "unit": "em" },
+          "name_color": "#0B163F",
+          "name_typography_font_family": "Outfit",
+          "name_typography_font_weight": "700",
+          "title_color": "#1B2F8A",
+          "title_typography_font_family": "Jost",
+          "title_typography_font_size": { "size": 13, "unit": "px" },
+          "stars_color": "#F4A017"
+        }
+      }
+    ]
+  },
+  {
+    "id": "blog_section",
+    "elType": "container",
+    "settings": {
+      "content_width": "boxed",
+      "flex_direction": "column",
+      "align_items": "center",
+      "background_background": "classic",
+      "background_color": "#FFFFFF",
+      "padding": { "top": "100", "right": "40", "bottom": "100", "left": "40", "unit": "px", "isLinked": false },
+      "padding_mobile": { "top": "60", "right": "20", "bottom": "60", "left": "20", "unit": "px", "isLinked": false },
+      "_element_id": "blog"
+    },
+    "elements": [
+      {
+        "id": "blog_label",
+        "elType": "widget",
+        "widgetType": "text-editor",
+        "settings": {
+          "editor": "<p style=\"font-family:Jost;font-size:13px;font-weight:600;color:#1B2F8A;text-transform:uppercase;letter-spacing:3px;text-align:center;\">Market Intelligence</p>"
+        }
+      },
+      {
+        "id": "blog_heading",
+        "elType": "widget",
+        "widgetType": "heading",
+        "settings": {
+          "title": "Market Insights & Articles",
+          "header_size": "h2",
+          "align": "center",
+          "title_color": "#0B163F",
+          "typography_font_family": "Outfit",
+          "typography_font_size": { "size": 44, "unit": "px" },
+          "typography_font_size_mobile": { "size": 30, "unit": "px" },
+          "typography_font_weight": "700",
+          "animation": "fadeInUp"
+        }
+      },
+      {
+        "id": "blog_grid",
+        "elType": "widget",
+        "widgetType": "posts",
+        "settings": {
+          "posts_per_page": 3,
+          "columns": 3,
+          "columns_tablet": 2,
+          "columns_mobile": 1,
+          "show_image": "yes",
+          "image_size": "medium",
+          "image_ratio": "56.25%",
+          "show_date": "yes",
+          "show_author": "no",
+          "show_excerpt": "yes",
+          "excerpt_length": 20,
+          "show_read_more": "yes",
+          "read_more_string": "Read More",
+          "title_color": "#0B163F",
+          "title_typography_font_family": "Outfit",
+          "title_typography_font_weight": "700",
+          "excerpt_color": "#5F6674",
+          "excerpt_typography_font_family": "Jost",
+          "meta_color": "#1B2F8A",
+          "read_more_color": "#1B2F8A",
+          "read_more_hover_color": "#0B163F",
+          "item_border_radius": { "top": "16", "right": "16", "bottom": "16", "left": "16", "unit": "px", "isLinked": true },
+          "item_box_shadow": { "horizontal": 0, "vertical": 8, "blur": 32, "spread": 0, "color": "rgba(27,47,138,0.10)" },
+          "margin": { "top": "48", "unit": "px", "isLinked": false }
+        }
+      }
+    ]
+  },
+  {
+    "id": "consultation_section",
+    "elType": "container",
+    "settings": {
+      "content_width": "full",
+      "flex_direction": "row",
+      "flex_direction_mobile": "column",
+      "align_items": "stretch",
+      "background_background": "classic",
+      "background_color": "#F4F6F9",
+      "padding": { "top": "0", "right": "0", "bottom": "0", "left": "0", "unit": "px", "isLinked": false },
+      "_element_id": "contact"
+    },
+    "elements": [
+      {
+        "id": "consult_left",
+        "elType": "container",
+        "settings": {
+          "flex_direction": "column",
+          "justify_content": "center",
+          "background_background": "gradient",
+          "background_gradient_angle": { "size": 135, "unit": "deg" },
+          "background_color": "#0B163F",
+          "background_color_stop": { "size": 0, "unit": "%" },
+          "background_color_b": "#1B2F8A",
+          "background_color_b_stop": { "size": 100, "unit": "%" },
+          "padding": { "top": "100", "right": "80", "bottom": "100", "left": "80", "unit": "px", "isLinked": false },
+          "padding_mobile": { "top": "60", "right": "24", "bottom": "60", "left": "24", "unit": "px", "isLinked": false },
+          "width": { "size": 45, "unit": "%" },
+          "width_mobile": { "size": 100, "unit": "%" },
+          "gap": { "size": 28, "unit": "px" }
+        },
+        "elements": [
+          {
+            "id": "consult_label",
+            "elType": "widget",
+            "widgetType": "text-editor",
+            "settings": {
+              "editor": "<p style=\"font-family:Jost;font-size:13px;font-weight:600;color:rgba(255,255,255,0.5);text-transform:uppercase;letter-spacing:3px;\">Free Consultation</p>"
+            }
+          },
+          {
+            "id": "consult_heading",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+              "title": "Ready to Invest? Let's Talk.",
+              "header_size": "h2",
+              "title_color": "#FFFFFF",
+              "typography_font_family": "Outfit",
+              "typography_font_size": { "size": 44, "unit": "px" },
+              "typography_font_size_mobile": { "size": 30, "unit": "px" },
+              "typography_font_weight": "700",
+              "animation": "fadeInLeft"
+            }
+          },
+          {
+            "id": "consult_body",
+            "elType": "widget",
+            "widgetType": "text-editor",
+            "settings": {
+              "editor": "<p style=\"font-family:Jost;font-size:17px;color:rgba(255,255,255,0.70);line-height:1.8;font-weight:300;\">Book a free 30-minute consultation with one of our senior property advisors. No obligation, no pressure — just expert guidance tailored to your goals.</p>"
+            }
+          },
+          {
+            "id": "consult_contact_info",
+            "elType": "widget",
+            "widgetType": "text-editor",
+            "settings": {
+              "editor": "<div style=\"display:flex;flex-direction:column;gap:16px;margin-top:8px;\"><div style=\"display:flex;align-items:flex-start;gap:12px;\"><span style=\"font-size:20px;color:rgba(255,255,255,0.6);\">&#128205;</span><div><p style=\"margin:0;font-family:Jost;font-size:14px;color:rgba(255,255,255,0.5);font-weight:500;\">Office Address</p><p style=\"margin:4px 0 0;font-family:Jost;font-size:15px;color:#FFFFFF;font-weight:400;\">1/3C, 6 Block, PECHS Extension Block 6, Karachi, 75400</p></div></div><div style=\"display:flex;align-items:center;gap:12px;\"><span style=\"font-size:20px;color:rgba(255,255,255,0.6);\">&#128222;</span><div><p style=\"margin:0;font-family:Jost;font-size:14px;color:rgba(255,255,255,0.5);font-weight:500;\">Phone / WhatsApp</p><a href=\"tel:+923255822254\" style=\"display:block;margin:4px 0 0;font-family:Jost;font-size:15px;color:#25D366;font-weight:500;text-decoration:none;\">+92 325 5822254</a></div></div><div style=\"display:flex;align-items:center;gap:12px;\"><span style=\"font-size:20px;color:rgba(255,255,255,0.6);\">&#128337;</span><div><p style=\"margin:0;font-family:Jost;font-size:14px;color:rgba(255,255,255,0.5);font-weight:500;\">Office Hours</p><p style=\"margin:4px 0 0;font-family:Jost;font-size:15px;color:#FFFFFF;font-weight:400;\">Mon–Sat: 9:00 AM – 7:00 PM</p></div></div></div>"
+            }
+          },
+          {
+            "id": "consult_wa_btn",
+            "elType": "widget",
+            "widgetType": "button",
+            "settings": {
+              "text": "Chat on WhatsApp Now",
+              "link": { "url": "https://wa.me/923255822254?text=Hi%20Aitemad!%20I%20want%20to%20book%20a%20free%20consultation.", "is_external": true },
+              "icon": { "library": "fa-brands", "value": "fab fa-whatsapp" },
+              "icon_align": "left",
+              "icon_indent": { "size": 10, "unit": "px" },
+              "background_color": "#25D366",
+              "button_text_color": "#FFFFFF",
+              "hover_color": "#FFFFFF",
+              "button_background_hover_color": "#1DA851",
+              "border_radius": { "top": "8", "right": "8", "bottom": "8", "left": "8", "unit": "px", "isLinked": true },
+              "padding": { "top": "18", "right": "36", "bottom": "18", "left": "36", "unit": "px", "isLinked": false },
+              "typography_font_family": "Jost",
+              "typography_font_weight": "600",
+              "typography_font_size": { "size": 16, "unit": "px" }
+            }
+          }
+        ]
+      },
+      {
+        "id": "consult_right",
+        "elType": "container",
+        "settings": {
+          "flex_direction": "column",
+          "justify_content": "center",
+          "background_background": "classic",
+          "background_color": "#FFFFFF",
+          "padding": { "top": "80", "right": "80", "bottom": "80", "left": "80", "unit": "px", "isLinked": false },
+          "padding_mobile": { "top": "48", "right": "24", "bottom": "48", "left": "24", "unit": "px", "isLinked": false },
+          "width": { "size": 55, "unit": "%" },
+          "width_mobile": { "size": 100, "unit": "%" }
+        },
+        "elements": [
+          {
+            "id": "consult_form_title",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+              "title": "Book Your Free Consultation",
+              "header_size": "h3",
+              "title_color": "#0B163F",
+              "typography_font_family": "Outfit",
+              "typography_font_size": { "size": 28, "unit": "px" },
+              "typography_font_weight": "700",
+              "margin": { "bottom": "32", "unit": "px", "isLinked": false }
+            }
+          },
+          {
+            "id": "consult_form",
+            "elType": "widget",
+            "widgetType": "form",
+            "settings": {
+              "form_name": "Consultation Booking",
+              "form_fields": [
+                {
+                  "field_type": "text",
+                  "field_label": "Full Name",
+                  "field_placeholder": "Your full name",
+                  "required": "yes",
+                  "width": "50",
+                  "width_mobile": "100",
+                  "_id": "cf_name"
+                },
+                {
+                  "field_type": "tel",
+                  "field_label": "Phone / WhatsApp",
+                  "field_placeholder": "0325 5822254",
+                  "required": "yes",
+                  "width": "50",
+                  "width_mobile": "100",
+                  "_id": "cf_phone"
+                },
+                {
+                  "field_type": "email",
+                  "field_label": "Email Address",
+                  "field_placeholder": "you@example.com",
+                  "required": "yes",
+                  "width": "100",
+                  "_id": "cf_email"
+                },
+                {
+                  "field_type": "select",
+                  "field_label": "Budget Range",
+                  "required": "yes",
+                  "width": "50",
+                  "width_mobile": "100",
+                  "field_options": "Under PKR 50 Lakh|PKR 50L – 1 Crore|PKR 1–3 Crore|PKR 3–5 Crore|PKR 5 Crore+",
+                  "_id": "cf_budget"
+                },
+                {
+                  "field_type": "select",
+                  "field_label": "I Am Interested In",
+                  "required": "yes",
+                  "width": "50",
+                  "width_mobile": "100",
+                  "field_options": "Buying a Property|Selling My Property|Real Estate Investment|General Consultation",
+                  "_id": "cf_interest"
+                },
+                {
+                  "field_type": "textarea",
+                  "field_label": "Additional Message",
+                  "field_placeholder": "Tell us about your requirements...",
+                  "required": "no",
+                  "width": "100",
+                  "rows": 4,
+                  "_id": "cf_message"
+                }
+              ],
+              "submit_button": {
+                "text": "Book Free Consultation",
+                "size": "xl",
+                "background_color": "#1B2F8A",
+                "button_text_color": "#FFFFFF",
+                "hover_color": "#FFFFFF",
+                "button_background_hover_color": "#0B163F",
+                "border_radius": { "top": "8", "right": "8", "bottom": "8", "left": "8", "unit": "px", "isLinked": true },
+                "typography_font_family": "Jost",
+                "typography_font_weight": "600",
+                "width": "100"
+              },
+              "label_typography_font_family": "Jost",
+              "label_typography_font_weight": "500",
+              "label_color": "#0B163F",
+              "input_border_radius": { "top": "8", "right": "8", "bottom": "8", "left": "8", "unit": "px", "isLinked": true },
+              "input_border_color": "rgba(27,47,138,0.20)",
+              "input_focus_border_color": "#1B2F8A",
+              "success_message": "Thank you! We will contact you within 2 business hours to confirm your consultation."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "faq_section",
+    "elType": "container",
+    "settings": {
+      "content_width": "boxed",
+      "flex_direction": "column",
+      "align_items": "center",
+      "background_background": "classic",
+      "background_color": "#F4F6F9",
+      "padding": { "top": "100", "right": "40", "bottom": "100", "left": "40", "unit": "px", "isLinked": false },
+      "padding_mobile": { "top": "60", "right": "20", "bottom": "60", "left": "20", "unit": "px", "isLinked": false },
+      "_element_id": "faq"
+    },
+    "elements": [
+      {
+        "id": "faq_label",
+        "elType": "widget",
+        "widgetType": "text-editor",
+        "settings": {
+          "editor": "<p style=\"font-family:Jost;font-size:13px;font-weight:600;color:#1B2F8A;text-transform:uppercase;letter-spacing:3px;text-align:center;\">Common Questions</p>"
+        }
+      },
+      {
+        "id": "faq_heading",
+        "elType": "widget",
+        "widgetType": "heading",
+        "settings": {
+          "title": "Frequently Asked Questions",
+          "header_size": "h2",
+          "align": "center",
+          "title_color": "#0B163F",
+          "typography_font_family": "Outfit",
+          "typography_font_size": { "size": 44, "unit": "px" },
+          "typography_font_size_mobile": { "size": 30, "unit": "px" },
+          "typography_font_weight": "700",
+          "margin": { "bottom": "64", "unit": "px", "isLinked": false },
+          "animation": "fadeInUp"
+        }
+      },
+      {
+        "id": "faq_accordion",
+        "elType": "widget",
+        "widgetType": "accordion",
+        "settings": {
+          "tabs": [
+            {
+              "tab_title": "How do I start investing in real estate through Aitemad?",
+              "tab_content": "The first step is a free consultation call with one of our senior advisors. We'll assess your financial goals, budget, and risk appetite, then recommend the most suitable investment opportunities from our verified portfolio. You can book a consultation through this website or call us directly on 0325 5822254.",
+              "_id": "faq1"
+            },
+            {
+              "tab_title": "Are the properties you list legally verified?",
+              "tab_content": "Absolutely. Every property and project we recommend goes through a rigorous verification process including NOC checks, developer background screening, title deed verification, and site visits by our team. We only list opportunities we would invest in ourselves.",
+              "_id": "faq2"
+            },
+            {
+              "tab_title": "Can overseas Pakistanis invest through Aitemad?",
+              "tab_content": "Yes, we have a dedicated process for overseas investors. We handle all documentation, legal formalities, and on-ground coordination on your behalf. Power of Attorney arrangements are fully supported. We communicate via WhatsApp, video calls, and email at times convenient for you abroad.",
+              "_id": "faq3"
+            },
+            {
+              "tab_title": "What kind of returns can I expect?",
+              "tab_content": "Returns vary by project type and location, but Karachi's premium residential and commercial segments have historically delivered 15–30% annual appreciation. Rental yields in DHA and Bahria Town range from 5–10% per annum. We provide transparent ROI projections for every opportunity we present.",
+              "_id": "faq4"
+            },
+            {
+              "tab_title": "Do you offer payment plans for properties?",
+              "tab_content": "Yes, most of our featured projects offer flexible 2–5 year instalment plans. We also work with Pakistan's leading banks for mortgage financing and have partnerships with developer finance teams for special payment arrangements.",
+              "_id": "faq5"
+            },
+            {
+              "tab_title": "How long does it take to sell my property through Aitemad?",
+              "tab_content": "The average sale timeline through our network is 2–8 weeks depending on property type, location, and pricing. Our professional marketing (professional photography, 3D tours, social media campaigns) and our database of pre-qualified buyers typically accelerate the process significantly.",
+              "_id": "faq6"
+            },
+            {
+              "tab_title": "What are your service fees?",
+              "tab_content": "Our initial consultation is completely free. For buyer-side services, we charge a standard 1% commission on completed transactions. For seller-side marketing, fees depend on the scope of the marketing campaign. All fees are disclosed transparently before you commit to anything.",
+              "_id": "faq7"
+            },
+            {
+              "tab_title": "Where is your office located?",
+              "tab_content": "Our head office is at 1/3C, 6 Block, PECHS Extension Block 6, Karachi, 75400. We are open Monday to Saturday, 9:00 AM to 7:00 PM. Walk-in appointments are welcome, though booking in advance ensures a senior advisor is available for you.",
+              "_id": "faq8"
+            }
+          ],
+          "selected_tab": 0,
+          "title_html_tag": "h3",
+          "title_color": "#0B163F",
+          "title_typography_font_family": "Outfit",
+          "title_typography_font_size": { "size": 18, "unit": "px" },
+          "title_typography_font_weight": "600",
+          "content_color": "#5F6674",
+          "content_typography_font_family": "Jost",
+          "content_typography_font_size": { "size": 16, "unit": "px" },
+          "content_typography_line_height": { "size": 1.75, "unit": "em" },
+          "icon_color": "#1B2F8A",
+          "border_color": "rgba(27,47,138,0.12)",
+          "item_margin": { "bottom": "16", "unit": "px", "isLinked": false },
+          "width": { "size": 800, "unit": "px" },
+          "width_tablet": { "size": 100, "unit": "%" },
+          "width_mobile": { "size": 100, "unit": "%" }
+        }
+      }
+    ]
+  },
+  {
+    "id": "footer_section",
+    "elType": "container",
+    "settings": {
+      "content_width": "boxed",
+      "flex_direction": "column",
+      "background_background": "classic",
+      "background_color": "#0B163F",
+      "padding": { "top": "80", "right": "40", "bottom": "0", "left": "40", "unit": "px", "isLinked": false },
+      "padding_mobile": { "top": "60", "right": "20", "bottom": "0", "left": "20", "unit": "px", "isLinked": false }
+    },
+    "elements": [
+      {
+        "id": "footer_top",
+        "elType": "container",
+        "settings": {
+          "flex_direction": "row",
+          "flex_wrap": "wrap",
+          "justify_content": "space-between",
+          "gap": { "size": 48, "unit": "px" },
+          "gap_mobile": { "size": 40, "unit": "px" },
+          "width": { "size": 100, "unit": "%" },
+          "padding": { "bottom": "64", "unit": "px", "isLinked": false }
+        },
+        "elements": [
+          {
+            "id": "footer_brand",
+            "elType": "container",
+            "settings": {
+              "flex_direction": "column",
+              "gap": { "size": 20, "unit": "px" },
+              "width": { "size": 28, "unit": "%" },
+              "width_tablet": { "size": 45, "unit": "%" },
+              "width_mobile": { "size": 100, "unit": "%" }
+            },
+            "elements": [
+              {
+                "id": "footer_logo",
+                "elType": "widget",
+                "widgetType": "image",
+                "settings": {
+                  "image": { "url": "/logo-dark.jpeg", "alt": "Aitemad Marketing" },
+                  "image_size": "custom",
+                  "image_custom_dimension": { "width": "180", "height": "" },
+                  "width": { "size": 180, "unit": "px" }
+                }
+              },
+              {
+                "id": "footer_tagline",
+                "elType": "widget",
+                "widgetType": "text-editor",
+                "settings": {
+                  "editor": "<p style=\"font-family:Jost;font-size:15px;color:rgba(255,255,255,0.60);line-height:1.75;font-weight:300;\">Invest Smart. Buy Better. Build Wealth With Confidence. Your trusted real estate partner in Karachi, Pakistan.</p>"
+                }
+              },
+              {
+                "id": "footer_socials",
+                "elType": "container",
+                "settings": {
+                  "flex_direction": "row",
+                  "gap": { "size": 12, "unit": "px" }
+                },
+                "elements": [
+                  {
+                    "id": "social_fb",
+                    "elType": "widget",
+                    "widgetType": "icon",
+                    "settings": {
+                      "icon": { "library": "fa-brands", "value": "fab fa-facebook-f" },
+                      "link": { "url": "https://www.facebook.com/profile.php?id=100091963865645", "is_external": true },
+                      "view": "framed",
+                      "shape": "circle",
+                      "primary_color": "rgba(255,255,255,0.60)",
+                      "secondary_color": "rgba(255,255,255,0.08)",
+                      "size": { "size": 16, "unit": "px" },
+                      "padding": { "size": 12, "unit": "px" }
+                    }
+                  },
+                  {
+                    "id": "social_li",
+                    "elType": "widget",
+                    "widgetType": "icon",
+                    "settings": {
+                      "icon": { "library": "fa-brands", "value": "fab fa-linkedin-in" },
+                      "link": { "url": "https://www.linkedin.com/company/aitemad-marketing", "is_external": true },
+                      "view": "framed",
+                      "shape": "circle",
+                      "primary_color": "rgba(255,255,255,0.60)",
+                      "secondary_color": "rgba(255,255,255,0.08)",
+                      "size": { "size": 16, "unit": "px" },
+                      "padding": { "size": 12, "unit": "px" }
+                    }
+                  },
+                  {
+                    "id": "social_wa",
+                    "elType": "widget",
+                    "widgetType": "icon",
+                    "settings": {
+                      "icon": { "library": "fa-brands", "value": "fab fa-whatsapp" },
+                      "link": { "url": "https://wa.me/923255822254", "is_external": true },
+                      "view": "framed",
+                      "shape": "circle",
+                      "primary_color": "#25D366",
+                      "secondary_color": "rgba(37,211,102,0.12)",
+                      "size": { "size": 16, "unit": "px" },
+                      "padding": { "size": 12, "unit": "px" }
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "footer_quick",
+            "elType": "container",
+            "settings": {
+              "flex_direction": "column",
+              "gap": { "size": 16, "unit": "px" },
+              "width": { "size": 15, "unit": "%" },
+              "width_tablet": { "size": 40, "unit": "%" },
+              "width_mobile": { "size": 45, "unit": "%" }
+            },
+            "elements": [
+              {
+                "id": "footer_quick_title",
+                "elType": "widget",
+                "widgetType": "heading",
+                "settings": {
+                  "title": "Quick Links",
+                  "header_size": "h4",
+                  "title_color": "#FFFFFF",
+                  "typography_font_family": "Outfit",
+                  "typography_font_size": { "size": 16, "unit": "px" },
+                  "typography_font_weight": "600",
+                  "margin": { "bottom": "8", "unit": "px", "isLinked": false }
+                }
+              },
+              {
+                "id": "footer_quick_links",
+                "elType": "widget",
+                "widgetType": "text-editor",
+                "settings": {
+                  "editor": "<ul style=\"list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:10px;\"><li><a href=\"#home\" style=\"font-family:Jost;font-size:14px;color:rgba(255,255,255,0.60);text-decoration:none;font-weight:300;\">Home</a></li><li><a href=\"#about\" style=\"font-family:Jost;font-size:14px;color:rgba(255,255,255,0.60);text-decoration:none;font-weight:300;\">About Us</a></li><li><a href=\"#projects\" style=\"font-family:Jost;font-size:14px;color:rgba(255,255,255,0.60);text-decoration:none;font-weight:300;\">Projects</a></li><li><a href=\"#blog\" style=\"font-family:Jost;font-size:14px;color:rgba(255,255,255,0.60);text-decoration:none;font-weight:300;\">Blog</a></li><li><a href=\"#contact\" style=\"font-family:Jost;font-size:14px;color:rgba(255,255,255,0.60);text-decoration:none;font-weight:300;\">Contact</a></li><li><a href=\"#faq\" style=\"font-family:Jost;font-size:14px;color:rgba(255,255,255,0.60);text-decoration:none;font-weight:300;\">FAQ</a></li></ul>"
+                }
+              }
+            ]
+          },
+          {
+            "id": "footer_services",
+            "elType": "container",
+            "settings": {
+              "flex_direction": "column",
+              "gap": { "size": 16, "unit": "px" },
+              "width": { "size": 18, "unit": "%" },
+              "width_tablet": { "size": 40, "unit": "%" },
+              "width_mobile": { "size": 45, "unit": "%" }
+            },
+            "elements": [
+              {
+                "id": "footer_services_title",
+                "elType": "widget",
+                "widgetType": "heading",
+                "settings": {
+                  "title": "Our Services",
+                  "header_size": "h4",
+                  "title_color": "#FFFFFF",
+                  "typography_font_family": "Outfit",
+                  "typography_font_size": { "size": 16, "unit": "px" },
+                  "typography_font_weight": "600",
+                  "margin": { "bottom": "8", "unit": "px", "isLinked": false }
+                }
+              },
+              {
+                "id": "footer_services_links",
+                "elType": "widget",
+                "widgetType": "text-editor",
+                "settings": {
+                  "editor": "<ul style=\"list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:10px;\"><li><a href=\"#services\" style=\"font-family:Jost;font-size:14px;color:rgba(255,255,255,0.60);text-decoration:none;font-weight:300;\">Buy Property</a></li><li><a href=\"#services\" style=\"font-family:Jost;font-size:14px;color:rgba(255,255,255,0.60);text-decoration:none;font-weight:300;\">Sell Property</a></li><li><a href=\"#services\" style=\"font-family:Jost;font-size:14px;color:rgba(255,255,255,0.60);text-decoration:none;font-weight:300;\">Property Investment</a></li><li><a href=\"#contact\" style=\"font-family:Jost;font-size:14px;color:rgba(255,255,255,0.60);text-decoration:none;font-weight:300;\">Advisory Services</a></li><li><a href=\"#contact\" style=\"font-family:Jost;font-size:14px;color:rgba(255,255,255,0.60);text-decoration:none;font-weight:300;\">Legal Consultancy</a></li><li><a href=\"#contact\" style=\"font-family:Jost;font-size:14px;color:rgba(255,255,255,0.60);text-decoration:none;font-weight:300;\">Market Research</a></li></ul>"
+                }
+              }
+            ]
+          },
+          {
+            "id": "footer_contact_col",
+            "elType": "container",
+            "settings": {
+              "flex_direction": "column",
+              "gap": { "size": 16, "unit": "px" },
+              "width": { "size": 28, "unit": "%" },
+              "width_tablet": { "size": 100, "unit": "%" },
+              "width_mobile": { "size": 100, "unit": "%" }
+            },
+            "elements": [
+              {
+                "id": "footer_contact_title",
+                "elType": "widget",
+                "widgetType": "heading",
+                "settings": {
+                  "title": "Contact Us",
+                  "header_size": "h4",
+                  "title_color": "#FFFFFF",
+                  "typography_font_family": "Outfit",
+                  "typography_font_size": { "size": 16, "unit": "px" },
+                  "typography_font_weight": "600",
+                  "margin": { "bottom": "8", "unit": "px", "isLinked": false }
+                }
+              },
+              {
+                "id": "footer_contact_info",
+                "elType": "widget",
+                "widgetType": "text-editor",
+                "settings": {
+                  "editor": "<div style=\"display:flex;flex-direction:column;gap:14px;\"><div style=\"display:flex;gap:10px;align-items:flex-start;\"><span style=\"font-size:16px;color:rgba(255,255,255,0.40);margin-top:2px;\">&#128205;</span><p style=\"margin:0;font-family:Jost;font-size:14px;color:rgba(255,255,255,0.60);line-height:1.6;font-weight:300;\">1/3C, 6 Block, PECHS Extension Block 6, Karachi, 75400</p></div><div style=\"display:flex;gap:10px;align-items:center;\"><span style=\"font-size:16px;color:rgba(255,255,255,0.40);\">&#128222;</span><a href=\"tel:+923255822254\" style=\"font-family:Jost;font-size:14px;color:rgba(255,255,255,0.60);text-decoration:none;font-weight:300;\">+92 325 5822254</a></div><div style=\"display:flex;gap:10px;align-items:center;\"><span style=\"font-size:16px;color:rgba(255,255,255,0.40);\">&#128337;</span><p style=\"margin:0;font-family:Jost;font-size:14px;color:rgba(255,255,255,0.60);font-weight:300;\">Mon – Sat, 9 AM – 7 PM</p></div></div>"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "footer_divider",
+        "elType": "widget",
+        "widgetType": "divider",
+        "settings": {
+          "color": "rgba(255,255,255,0.08)",
+          "weight": { "size": 1, "unit": "px" },
+          "width": { "size": 100, "unit": "%" }
+        }
+      },
+      {
+        "id": "footer_bottom",
+        "elType": "container",
+        "settings": {
+          "flex_direction": "row",
+          "flex_direction_mobile": "column",
+          "justify_content": "space-between",
+          "align_items": "center",
+          "padding": { "top": "24", "right": "0", "bottom": "24", "left": "0", "unit": "px", "isLinked": false },
+          "gap_mobile": { "size": 12, "unit": "px" }
+        },
+        "elements": [
+          {
+            "id": "footer_copyright",
+            "elType": "widget",
+            "widgetType": "text-editor",
+            "settings": {
+              "editor": "<p style=\"font-family:Jost;font-size:14px;color:rgba(255,255,255,0.40);font-weight:300;margin:0;\">© 2025 Aitemad Marketing. All rights reserved.</p>"
+            }
+          },
+          {
+            "id": "footer_legal_links",
+            "elType": "widget",
+            "widgetType": "text-editor",
+            "settings": {
+              "editor": "<p style=\"margin:0;\"><a href=\"#\" style=\"font-family:Jost;font-size:14px;color:rgba(255,255,255,0.40);text-decoration:none;font-weight:300;margin-right:20px;\">Privacy Policy</a><a href=\"#\" style=\"font-family:Jost;font-size:14px;color:rgba(255,255,255,0.40);text-decoration:none;font-weight:300;\">Terms of Service</a></p>"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "floating_wa_btn",
+    "elType": "container",
+    "settings": {
+      "content_width": "full",
+      "position": "fixed",
+      "z_index": 9999,
+      "_position": "fixed",
+      "right": { "size": 24, "unit": "px" },
+      "bottom": { "size": 24, "unit": "px" },
+      "width": "auto",
+      "css_classes": "floating-whatsapp"
+    },
+    "elements": [
+      {
+        "id": "floating_wa_icon",
+        "elType": "widget",
+        "widgetType": "icon",
+        "settings": {
+          "icon": { "library": "fa-brands", "value": "fab fa-whatsapp" },
+          "link": { "url": "https://wa.me/923255822254?text=Hello%20Aitemad%20Marketing!%20I%20would%20like%20to%20know%20more.", "is_external": true },
+          "view": "stacked",
+          "shape": "circle",
+          "primary_color": "#FFFFFF",
+          "secondary_color": "#25D366",
+          "size": { "size": 28, "unit": "px" },
+          "padding": { "size": 20, "unit": "px" },
+          "box_shadow_box_shadow_type": "yes",
+          "box_shadow_box_shadow": { "horizontal": 0, "vertical": 8, "blur": 32, "spread": 0, "color": "rgba(37,211,102,0.40)" },
+          "hover_secondary_color": "#1DA851"
+        }
+      }
+    ]
+  }
+]

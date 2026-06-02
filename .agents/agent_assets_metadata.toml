@@ -1,5 +1,4 @@
 uploads = []
-outputs = []
 
 [[generated]]
 id = "Y-Jcl1D-AF2Ui-9x1XhPY"
@@ -60,3 +59,9 @@ id = "1UV9xEdD_eIwpW7dNzQ1M"
 uri = "file://artifacts/aitemad/public/blog-2.png"
 type = "image"
 title = "Signing property contract"
+
+[[outputs]]
+id = "x5D4e8vHa8-sb-e_NO_en"
+uri = "file://exports/aitemad-elementor-template.json"
+type = "unspecified"
+title = "Aitemad Marketing — Elementor Pro Template"
