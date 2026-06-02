@@ -65,3 +65,9 @@ id = "x5D4e8vHa8-sb-e_NO_en"
 uri = "file://exports/aitemad-elementor-template.json"
 type = "unspecified"
 title = "Aitemad Marketing — Elementor Pro Template"
+
+[[outputs]]
+id = "mzHg8QccqYAdT8K8zfF0z"
+uri = "file://exports/aitemad-elementor-kit.zip"
+type = "unspecified"
+title = "Aitemad Marketing — Elementor Pro Kit (Import Ready)"

@@ -1,0 +1,50 @@
+{
+  "settings": {
+    "custom_colors": [
+      {
+        "_id": "col1",
+        "title": "Primary Blue",
+        "color": "#1B2F8A"
+      },
+      {
+        "_id": "col2",
+        "title": "Deep Navy",
+        "color": "#0B163F"
+      },
+      {
+        "_id": "col3",
+        "title": "Accent Green (WhatsApp)",
+        "color": "#25D366"
+      },
+      {
+        "_id": "col4",
+        "title": "Light Gray",
+        "color": "#F4F6F9"
+      },
+      {
+        "_id": "col5",
+        "title": "Text Gray",
+        "color": "#5F6674"
+      },
+      {
+        "_id": "col6",
+        "title": "Black",
+        "color": "#111111"
+      }
+    ],
+    "custom_typography": [
+      {
+        "_id": "typ1",
+        "title": "Headings",
+        "font_family": "Outfit",
+        "font_weight": "700"
+      },
+      {
+        "_id": "typ2",
+        "title": "Body",
+        "font_family": "Jost",
+        "font_weight": "400"
+      }
+    ]
+  }
+}

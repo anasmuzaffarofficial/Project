@@ -1,0 +1,41 @@
+{
+  "name": "Aitemad Marketing",
+  "title": "Aitemad Marketing – Full Website Kit",
+  "description": "World-class premium real estate website for Aitemad Marketing, Karachi. Includes hero, services, about, features, projects, calculator, property finder, testimonials, blog, consultation form, FAQ, and footer.",
+  "author": "Aitemad Marketing",
+  "thumbnail": "",
+  "created": "2025-06-02",
+  "elementor-version": "3.24.0",
+  "site-url": "https://aitemad.com",
+  "plugins": [
+    {
+      "name": "Elementor",
+      "plugin": "elementor/elementor.php",
+      "pluginUri": "https://elementor.com",
+      "version": "3.24.0"
+    },
+    {
+      "name": "Elementor Pro",
+      "plugin": "elementor-pro/elementor-pro.php",
+      "pluginUri": "https://elementor.com/pro",
+      "version": "3.24.0"
+    }
+  ],
+  "content": {
+    "page": [
+      {
+        "id": 1,
+        "title": "Home",
+        "doc_type": "wp-page",
+        "sub_type": "page",
+        "thumbnail": null,
+        "url": "/"
+      }
+    ]
+  },
+  "site-settings": [
+    "colors",
+    "typography",
+    "custom-css"
+  ]
+}
