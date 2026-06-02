@@ -1,0 +1,62 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "Y-Jcl1D-AF2Ui-9x1XhPY"
+uri = "file://artifacts/aitemad/public/hero-bg.png"
+type = "image"
+title = "Karachi skyline at night"
+
+[[generated]]
+id = "NBu56EMpOIEkEz_8ZJPMZ"
+uri = "file://artifacts/aitemad/public/about-office.png"
+type = "image"
+title = "Corporate meeting room"
+
+[[generated]]
+id = "HdwtcIRpe1RZAkIBO3Tzm"
+uri = "file://artifacts/aitemad/public/project-1.png"
+type = "image"
+title = "Luxury apartment building"
+
+[[generated]]
+id = "IPjy1awEZQwmZI8v_GXgH"
+uri = "file://artifacts/aitemad/public/project-2.png"
+type = "image"
+title = "Commercial plaza building"
+
+[[generated]]
+id = "oqpZ2dNxOkqV94o77Q4mn"
+uri = "file://artifacts/aitemad/public/project-3.png"
+type = "image"
+title = "Gated community villas"
+
+[[generated]]
+id = "HKtOh0pLAMDQLqpw7lfQi"
+uri = "file://artifacts/aitemad/public/project-4.png"
+type = "image"
+title = "Luxury penthouse interior"
+
+[[generated]]
+id = "uZR0uur6zoRNLeVH908PA"
+uri = "file://artifacts/aitemad/public/project-5.png"
+type = "image"
+title = "Modern seaside villa"
+
+[[generated]]
+id = "EX8aHrYoqVBU67z-8oktR"
+uri = "file://artifacts/aitemad/public/project-6.png"
+type = "image"
+title = "Corporate business hub"
+
+[[generated]]
+id = "B6k3POV2XMTavkahWT_2d"
+uri = "file://artifacts/aitemad/public/blog-1.png"
+type = "image"
+title = "Real estate market graph"
+
+[[generated]]
+id = "1UV9xEdD_eIwpW7dNzQ1M"
+uri = "file://artifacts/aitemad/public/blog-2.png"
+type = "image"
+title = "Signing property contract"

@@ -1,44 +1,62 @@
-# [Project name]
+# Aitemad Marketing Website
 
-_Replace the heading above with the project's name, and this line with one sentence describing what this app does for users._
+A world-class premium real estate website for Aitemad Marketing — a Karachi-based real estate marketing, investment advisory, and property consultancy firm.
 
 ## Run & Operate
 
+- `pnpm --filter @workspace/aitemad run dev` — run the frontend (served at `/`)
 - `pnpm --filter @workspace/api-server run dev` — run the API server (port 5000)
 - `pnpm run typecheck` — full typecheck across all packages
 - `pnpm run build` — typecheck + build all packages
-- `pnpm --filter @workspace/api-spec run codegen` — regenerate API hooks and Zod schemas from the OpenAPI spec
-- `pnpm --filter @workspace/db run push` — push DB schema changes (dev only)
-- Required env: `DATABASE_URL` — Postgres connection string
 
 ## Stack
 
 - pnpm workspaces, Node.js 24, TypeScript 5.9
-- API: Express 5
-- DB: PostgreSQL + Drizzle ORM
-- Validation: Zod (`zod/v4`), `drizzle-zod`
-- API codegen: Orval (from OpenAPI spec)
-- Build: esbuild (CJS bundle)
+- Frontend: React + Vite, Tailwind CSS v4, Framer Motion, Wouter
+- UI: shadcn/ui components, Radix UI primitives
+- Icons: lucide-react, react-icons/si (WhatsApp, LinkedIn, Facebook)
+- Fonts: Outfit (headings), Jost (body) via Google Fonts
+- API: Express 5 (api-server, currently minimal/health only)
 
 ## Where things live
 
-_Populate as you build — short repo map plus pointers to the source-of-truth file for DB schema, API contracts, theme files, etc._
+- `artifacts/aitemad/` — main frontend (React + Vite)
+- `artifacts/aitemad/public/logo-dark.jpeg` — logo on dark/navy background
+- `artifacts/aitemad/public/logo-white.jpeg` — logo on white background
+- `artifacts/aitemad/src/components/` — all section components
+- `artifacts/aitemad/src/pages/Home.tsx` — main page assembling all sections
+- `artifacts/api-server/` — Express API server (health endpoint only for now)
 
 ## Architecture decisions
 
-_Populate as you build — non-obvious choices a reader couldn't infer from the code (3-5 bullets)._
+- Single-page React app with scroll-based navigation (no router needed beyond App.tsx)
+- All sections rendered as separate component files for maintainability
+- Logo swaps based on scroll position (dark bg logo ↔ white bg logo)
+- WhatsApp integration uses official SiWhatsapp icon from react-icons/si only
+- Google Fonts loaded via @import url() as the absolute first line of index.css
 
 ## Product
 
-_Describe the high-level user-facing capabilities of this app once they exist._
+A full-featured real estate marketing website with:
+- Hero section with parallax + animated CTAs
+- User segmentation (Buy / Sell / Invest)
+- About, features, featured projects, investment calculator
+- Property finder, testimonials, blog preview, consultation form
+- FAQ, footer with social links
+- Floating WhatsApp button + sticky consultation CTA
 
 ## User preferences
 
-_Populate as you build — explicit user instructions worth remembering across sessions._
+- WhatsApp icon: use official SiWhatsapp from react-icons/si ONLY — no custom SVGs
+- Colors: Primary Blue #1F2558, Deep Navy #212864, White #FFFFFF, Light Gray #F4F6F9, Text Gray #6C6D70, Black #111111
+- Fonts: Outfit (headings), Jost (body) — no other font families
+- No emojis anywhere in the UI
 
 ## Gotchas
 
-_Populate as you build — sharp edges, "always run X before Y" rules._
+- @import url() for Google Fonts MUST be the very first line of index.css before @import "tailwindcss"
+- Logo images are in /public — reference as /logo-dark.jpeg, /logo-white.jpeg (not @assets)
+- WhatsApp number: 0325 5822254 → international format for wa.me: 923255822254
 
 ## Pointers
 
