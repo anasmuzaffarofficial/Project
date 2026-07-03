@@ -10,6 +10,14 @@ servers:
 tags:
   - name: health
     description: Health operations
+  - name: Auth
+    description: Lister authentication (signup, login, session)
+  - name: Properties
+    description: Public property search, detail, and listing submission
+  - name: Admin
+    description: Admin approval workflow for property listings
+  - name: Storage
+    description: Object storage upload and serving endpoints.
 paths:
   /healthz:
     get:
@@ -24,6 +32,388 @@ paths:
             application/json:
               schema:
                 $ref: "#/components/schemas/HealthStatus"
+
+  /auth/signup:
+    post:
+      operationId: signup
+      tags: [Auth]
+      summary: Create a new lister account
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/SignupInput"
+      responses:
+        "201":
+          description: Account created and session started
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/User"
+        "400":
+          description: Invalid input or email already registered
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorEnvelope"
+
+  /auth/login:
+    post:
+      operationId: login
+      tags: [Auth]
+      summary: Log in to an existing lister account
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/LoginInput"
+      responses:
+        "200":
+          description: Logged in
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/User"
+        "401":
+          description: Invalid credentials
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorEnvelope"
+
+  /auth/logout:
+    post:
+      operationId: logout
+      tags: [Auth]
+      summary: Log out of the current session
+      responses:
+        "204":
+          description: Logged out
+
+  /auth/me:
+    get:
+      operationId: getCurrentUser
+      tags: [Auth]
+      summary: Get the currently logged-in user
+      responses:
+        "200":
+          description: Current user
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/User"
+        "401":
+          description: Not logged in
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorEnvelope"
+
+  /properties:
+    get:
+      operationId: listProperties
+      tags: [Properties]
+      summary: Search approved public property listings
+      parameters:
+        - name: city
+          in: query
+          schema: { type: string }
+        - name: area
+          in: query
+          schema: { type: string }
+        - name: propertyType
+          in: query
+          schema: { $ref: "#/components/schemas/PropertyType" }
+        - name: purpose
+          in: query
+          schema: { $ref: "#/components/schemas/PropertyPurpose" }
+        - name: minPrice
+          in: query
+          schema: { type: number }
+        - name: maxPrice
+          in: query
+          schema: { type: number }
+        - name: bedrooms
+          in: query
+          schema: { type: integer }
+        - name: page
+          in: query
+          schema: { type: integer, default: 1, minimum: 1 }
+        - name: pageSize
+          in: query
+          schema: { type: integer, default: 12, minimum: 1, maximum: 48 }
+      responses:
+        "200":
+          description: Paginated approved listings
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/PropertyListResult"
+    post:
+      operationId: createProperty
+      tags: [Properties]
+      summary: Submit a new property listing (requires login)
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/PropertyInput"
+      responses:
+        "201":
+          description: Property submitted with status pending
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Property"
+        "401":
+          description: Not logged in
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorEnvelope"
+        "400":
+          description: Invalid input
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorEnvelope"
+
+  /properties/my:
+    get:
+      operationId: listMyProperties
+      tags: [Properties]
+      summary: List the current lister's own submissions
+      responses:
+        "200":
+          description: The logged-in user's listings
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/Property"
+        "401":
+          description: Not logged in
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorEnvelope"
+
+  /properties/by-property-id/{propertyId}:
+    get:
+      operationId: getPropertyByPublicId
+      tags: [Properties]
+      summary: Get an approved property listing by its public property ID
+      parameters:
+        - name: propertyId
+          in: path
+          required: true
+          schema: { type: string }
+      responses:
+        "200":
+          description: Property details
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Property"
+        "404":
+          description: Not found or not approved
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorEnvelope"
+
+  /admin/properties:
+    get:
+      operationId: adminListProperties
+      tags: [Admin]
+      summary: List all listings for admin review
+      parameters:
+        - name: status
+          in: query
+          schema: { $ref: "#/components/schemas/PropertyStatus" }
+      responses:
+        "200":
+          description: All listings matching the filter
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/Property"
+        "401":
+          description: Not logged in
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorEnvelope"
+        "403":
+          description: Not an admin
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorEnvelope"
+
+  /admin/properties/{id}/approve:
+    patch:
+      operationId: approveProperty
+      tags: [Admin]
+      summary: Approve a pending property listing
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema: { type: integer }
+      responses:
+        "200":
+          description: Approved property
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Property"
+        "404":
+          description: Not found
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorEnvelope"
+
+  /admin/properties/{id}/reject:
+    patch:
+      operationId: rejectProperty
+      tags: [Admin]
+      summary: Reject a pending property listing
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema: { type: integer }
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/PropertyRejection"
+      responses:
+        "200":
+          description: Rejected property
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Property"
+        "404":
+          description: Not found
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorEnvelope"
+
+  /storage/uploads/request-url:
+    post:
+      tags: [Storage]
+      operationId: requestUploadUrl
+      summary: Request a presigned URL for file upload
+      description: |
+        Returns a presigned GCS URL for direct upload. The client sends JSON
+        metadata here, then uploads the file directly to the returned URL.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/UploadUrlRequest'
+      responses:
+        '200':
+          description: Presigned upload URL generated.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/UploadUrlResponse'
+        '400':
+          description: Missing or invalid required fields.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorEnvelope'
+        '500':
+          description: Failed to generate upload URL.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorEnvelope'
+  /storage/public-objects/{filePath}:
+    get:
+      tags: [Storage]
+      operationId: getPublicObject
+      summary: Serve a public asset from PUBLIC_OBJECT_SEARCH_PATHS
+      description: |
+        Unconditionally public — no authentication or ACL checks.
+        Searches PUBLIC_OBJECT_SEARCH_PATHS for the given file path.
+      parameters:
+        - name: filePath
+          in: path
+          required: true
+          schema:
+            type: string
+          description: Relative file path within the public search paths.
+      responses:
+        '200':
+          description: Object content streamed with correct Content-Type.
+          content:
+            '*/*':
+              schema:
+                type: string
+                format: binary
+        '404':
+          description: File not found.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorEnvelope'
+        '500':
+          description: Failed to serve public object.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorEnvelope'
+  /storage/objects/{objectPath}:
+    get:
+      tags: [Storage]
+      operationId: getStorageObject
+      summary: Serve an object entity from PRIVATE_OBJECT_DIR
+      description: |
+        Serves object entities uploaded via presigned URLs. These can optionally
+        be protected with authentication or ACL checks based on the use case.
+      parameters:
+        - name: objectPath
+          in: path
+          required: true
+          schema:
+            type: string
+          description: Object path within the private object dir (e.g. `uploads/some-uuid`).
+      responses:
+        '200':
+          description: Object content streamed with correct Content-Type.
+          content:
+            '*/*':
+              schema:
+                type: string
+                format: binary
+        '404':
+          description: Object not found.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorEnvelope'
+        '500':
+          description: Failed to serve object.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorEnvelope'
+
 components:
   schemas:
     HealthStatus:
@@ -34,3 +424,184 @@ components:
       required:
         - status
 
+    ErrorEnvelope:
+      type: object
+      required: [error]
+      properties:
+        error:
+          type: string
+
+    User:
+      type: object
+      required: [id, name, email, phone, role, createdAt]
+      properties:
+        id: { type: integer }
+        name: { type: string }
+        email: { type: string }
+        phone: { type: string }
+        role: { type: string, enum: [user, admin] }
+        createdAt: { type: string, format: date-time }
+
+    SignupInput:
+      type: object
+      required: [name, email, phone, password]
+      properties:
+        name: { type: string, minLength: 1 }
+        email: { type: string, format: email }
+        phone: { type: string, minLength: 1 }
+        password: { type: string, minLength: 6 }
+
+    LoginInput:
+      type: object
+      required: [email, password]
+      properties:
+        email: { type: string, format: email }
+        password: { type: string, minLength: 1 }
+
+    PropertyType:
+      type: string
+      enum: [Residential, Commercial, Plot, Investment]
+
+    PropertyPurpose:
+      type: string
+      enum: [Sale, Rent]
+
+    SizeUnit:
+      type: string
+      enum: [Marla, Sqft, Kanal]
+
+    PropertyStatus:
+      type: string
+      enum: [pending, approved, rejected]
+
+    PropertyImage:
+      type: object
+      required: [id, imageUrl, sortOrder]
+      properties:
+        id: { type: integer }
+        imageUrl: { type: string }
+        sortOrder: { type: integer }
+
+    Property:
+      type: object
+      required:
+        - id
+        - propertyId
+        - userId
+        - propertyType
+        - purpose
+        - city
+        - area
+        - address
+        - price
+        - size
+        - sizeUnit
+        - description
+        - status
+        - createdAt
+        - images
+      properties:
+        id: { type: integer }
+        propertyId: { type: string }
+        userId: { type: integer }
+        propertyType: { $ref: "#/components/schemas/PropertyType" }
+        purpose: { $ref: "#/components/schemas/PropertyPurpose" }
+        city: { type: string }
+        area: { type: string }
+        address: { type: string }
+        price: { type: number }
+        size: { type: number }
+        sizeUnit: { $ref: "#/components/schemas/SizeUnit" }
+        bedrooms: { type: ["integer", "null"] }
+        bathrooms: { type: ["integer", "null"] }
+        description: { type: string }
+        paymentPlan: { type: ["string", "null"] }
+        status: { $ref: "#/components/schemas/PropertyStatus" }
+        rejectionReason: { type: ["string", "null"] }
+        createdAt: { type: string, format: date-time }
+        images:
+          type: array
+          items:
+            $ref: "#/components/schemas/PropertyImage"
+        listerName: { type: ["string", "null"] }
+        listerPhone: { type: ["string", "null"] }
+
+    PropertyListResult:
+      type: object
+      required: [items, total, page, pageSize]
+      properties:
+        items:
+          type: array
+          items:
+            $ref: "#/components/schemas/Property"
+        total: { type: integer }
+        page: { type: integer }
+        pageSize: { type: integer }
+
+    PropertyInput:
+      type: object
+      required:
+        - propertyType
+        - purpose
+        - city
+        - area
+        - address
+        - price
+        - size
+        - sizeUnit
+        - description
+        - images
+      properties:
+        propertyType: { $ref: "#/components/schemas/PropertyType" }
+        purpose: { $ref: "#/components/schemas/PropertyPurpose" }
+        city: { type: string, minLength: 1 }
+        area: { type: string, minLength: 1 }
+        address: { type: string, minLength: 1 }
+        price: { type: number, minimum: 0 }
+        size: { type: number, minimum: 0 }
+        sizeUnit: { $ref: "#/components/schemas/SizeUnit" }
+        bedrooms: { type: ["integer", "null"] }
+        bathrooms: { type: ["integer", "null"] }
+        description: { type: string, minLength: 1 }
+        paymentPlan: { type: ["string", "null"] }
+        images:
+          type: array
+          minItems: 1
+          maxItems: 10
+          items:
+            type: string
+
+    PropertyRejection:
+      type: object
+      properties:
+        reason: { type: ["string", "null"] }
+
+    UploadUrlRequest:
+      type: object
+      required: [name, size, contentType]
+      properties:
+        name:
+          type: string
+          minLength: 1
+          description: Original file name.
+        size:
+          type: integer
+          minimum: 1
+          description: File size in bytes.
+        contentType:
+          type: string
+          minLength: 1
+          description: MIME type of the file (e.g. `image/jpeg`).
+    UploadUrlResponse:
+      type: object
+      required: [uploadURL, objectPath]
+      properties:
+        uploadURL:
+          type: string
+          format: uri
+          description: Presigned GCS URL for PUT upload.
+        objectPath:
+          type: string
+          description: Normalized object path (e.g. `/objects/uploads/uuid`). Store this in your database.
+        metadata:
+          $ref: '#/components/schemas/UploadUrlRequest'

@@ -3,7 +3,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { build as esbuild } from "esbuild";
 import esbuildPluginPino from "esbuild-plugin-pino";
-import { rm } from "node:fs/promises";
+import { rm, copyFile } from "node:fs/promises";
 
 // Plugins (e.g. 'esbuild-plugin-pino') may use `require` to resolve dependencies
 globalThis.require = createRequire(import.meta.url);
@@ -118,6 +118,13 @@ globalThis.__dirname = __bannerPath.dirname(globalThis.__filename);
     `,
     },
   });
+
+  // connect-pg-simple reads table.sql from disk at runtime relative to its own
+  // module location; esbuild bundling doesn't carry non-JS assets, so copy it
+  // into dist manually.
+  const require = createRequire(import.meta.url);
+  const tableSqlSrc = require.resolve("connect-pg-simple/table.sql");
+  await copyFile(tableSqlSrc, path.resolve(distDir, "table.sql"));
 }
 
 buildAll().catch((err) => {

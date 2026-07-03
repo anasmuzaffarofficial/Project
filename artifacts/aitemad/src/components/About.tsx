@@ -1,7 +1,13 @@
 import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 
-const Counter = ({ end, suffix = "", duration = 2 }) => {
+interface CounterProps {
+  end: number;
+  suffix?: string;
+  duration?: number;
+}
+
+const Counter = ({ end, suffix = "", duration = 2 }: CounterProps) => {
   const [count, setCount] = useState(0);
 
   useEffect(() => {

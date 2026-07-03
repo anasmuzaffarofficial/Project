@@ -1,0 +1,123 @@
+Type: Functional upgrade to existing site (not a redesign)
+Existing Foundation: Keep all current design tokens untouched — typography (Outfit for headings, Jost for body), color palette (#1F2558, #212864, #FFFFFF, #F4F6F9, #6C6D70, #111111), card styles, glassmorphism effects, hover states, scroll animations, and responsive breakpoints (Mobile 320–767px / Tablet 768–1024px / Desktop 1025px+).
+
+1. Navigation Restructure
+Replace the current navbar with:
+ElementBehaviorHomeRoutes to homepageServiceRoutes to /serviceAboutRoutes to /aboutContactRoutes to /contactProperty ID search fieldSmall input + icon in navbar; searches listings by unique Property ID, returns matching listing detail page"+ Add Property" (CTA button)If user is logged in → opens listing submission flow. If not logged in → redirects to Login/Signup modal first, then continues to submission flow after auth
+Keep navbar sticky and transparent-on-scroll behavior from the original build. Mobile: collapse into hamburger menu with full-screen overlay, all links + CTA + Property ID search included.
+
+2. New Standalone Pages
+Build each as a fully routed page (own URL, own meta tags), not a homepage anchor section.
+/service
+
+Hero banner (headline + short subhead, consistent with homepage hero style but smaller)
+Service cards for: Property Buying Advisory, Property Selling Advisory, Investment Planning, Legal Guidance & Documentation, Market Analysis & Reports, Dedicated Client Support
+Each card: icon, title, 2–3 line description, "Learn More" or "Book Consultation" CTA
+End with a consultation lead-capture section (reuse existing form component)
+
+/about
+
+Company overview (expanded from homepage snippet)
+Mission / Vision / Core Values (3-column layout)
+Team section (photos, names, roles — placeholder-ready if client hasn't supplied team photos yet)
+Office photos gallery
+Stats bar (Happy Clients / Years Experience / Projects — reuse existing counter animation component)
+
+/contact
+
+Contact form: Name, Email, Phone, Subject, Message
+Office address block: 1/3C, 6 Block, PECHS Extension Block 6 P.E.C.H.S., Karachi, 75400
+Phone: 0325 5822254
+Embedded Google Map (office location)
+Social links: LinkedIn, Facebook (from footer)
+WhatsApp floating button retained on this page too
+
+Homepage: No structural change. Existing Buy/Sell/Invest segmentation cards should route to the public property search page pre-filtered by intent (e.g., "Buy Property" → /properties?type=buy).
+
+3. Property Listing System (Full-Stack Feature)
+This is the core new functionality. Build it as a proper database-backed feature, not a static form.
+3.1 Authentication (Listers Only)
+
+Separate signup/login system specifically for users who want to list properties.
+Fields: Full Name, Email, Phone Number, Password.
+Session-based auth (e.g., email/password with hashed passwords, secure sessions/JWT).
+Public visitors do NOT need an account to browse or search listings — auth is required only when submitting a new property.
+Logged-in users get a simple "My Listings" dashboard showing their own submissions and each one's status (Pending / Approved / Rejected).
+
+3.2 "Add Property" Submission Flow
+Multi-step form, matching existing design system (cards, spacing, glassmorphism inputs):
+
+Basic Info — Property Type (Residential / Commercial / Plot / Investment), Listing Purpose (Sale / Rent)
+Location — City, Area/Society, Full Address
+Details — Price (PKR), Area Size (with unit selector: Marla/Sqft/Kanal), Bedrooms, Bathrooms (conditional — only show if Residential)
+Description & Payment Plan — Free-text description, optional payment plan details (e.g., installments, lump sum)
+Images — Multi-image upload (recommend min 1, max 10), with preview thumbnails before submit
+Review & Submit — Summary screen before final submission
+
+On submit: save to database with status = "pending", submitted_by (user ID), created_at timestamp.
+3.3 Database Schema (minimum required tables)
+
+users (id, name, email, phone, password_hash, role: "user"/"admin", created_at)
+properties (id, user_id [FK], property_type, purpose, city, area, address, price, size, size_unit, bedrooms, bathrooms, description, payment_plan, status [pending/approved/rejected], created_at, property_id [public-facing unique ID e.g. AM-10234])
+property_images (id, property_id [FK], image_url, sort_order)
+
+Use PostgreSQL (Replit's built-in DB or equivalent) for persistence — not in-memory storage, since listings must survive restarts/deploys.
+3.4 Admin Approval Workflow
+
+Separate Admin role and login (/admin route, protected — not linked in public nav).
+Admin Dashboard shows:
+
+Pending queue: all listings awaiting review, with full details + image gallery preview
+Approve / Reject actions per listing (Reject can optionally include a reason field)
+All Listings view: filter by status (All / Pending / Approved / Rejected)
+
+
+Only "approved" listings are:
+
+Visible in public search results
+Given a live public detail page at /property/[property_id]
+
+
+Rejected/Pending listings are visible only to the submitting user (in "My Listings") and the admin — never to the public.
+Nice-to-have (build if time allows, not blocking): Email notification to the user when their listing status changes to Approved or Rejected.
+
+3.5 Public Property Search (No Login Required)
+
+Dedicated /properties page.
+Filters: Location (City/Area), Property Type, Purpose (Buy/Rent), Budget Range (slider), Bedrooms.
+Results displayed in the existing premium card grid style (image, location, price, key specs, "View Details" button) — visually consistent with Featured Projects section on homepage.
+Pagination or infinite scroll for large result sets.
+Property ID search (from navbar) jumps directly to a matching listing's detail page.
+
+3.6 Property Detail Page (/property/[property_id])
+
+Full image gallery (carousel/lightbox)
+All property details (price, size, location, bedrooms/bathrooms, description, payment plan)
+Lister contact info + "Contact Agent/Owner" CTA (click-to-call / WhatsApp)
+Schema markup: RealEstateListing structured data for SEO
+
+
+4. Design & UX Consistency Rules
+
+All new pages/forms must reuse existing component styles: buttons, input fields, card shadows, spacing scale, fade-up/scroll-reveal animations.
+Login/Signup UI should feel like a premium modal (glassmorphism, matches Hero's aesthetic) — not a generic form.
+Multi-step listing form should have a visible progress indicator across steps.
+Touch targets ≥48px on mobile; no horizontal scroll on any new page.
+
+
+5. SEO & Performance
+
+Every new page: unique <title>, meta description, Open Graph tags.
+Semantic HTML throughout (proper heading hierarchy, <nav>, <main>, <section> landmarks).
+RealEstateListing schema on property detail pages; LocalBusiness schema retained sitewide.
+Maintain 90+ Lighthouse score target — lazy-load property images, optimize uploaded image sizes on save (resize/compress server-side if possible).
+
+
+6. Build Priority (if time-constrained, build in this order)
+
+Navigation + new static pages (Service/About/Contact)
+Auth system (signup/login for listers)
+Add Property form → database
+Admin approval dashboard
+Public search + listing detail pages
+Polish: email notifications, SEO schema, performance tuning

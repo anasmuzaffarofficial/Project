@@ -1,0 +1,381 @@
+Build a world-class premium real estate website for Aitemad Marketing.
+
+Company Name:
+
+Aitemad Marketing
+
+Industry:
+
+Real Estate Marketing
+
+Real Estate Investment
+
+Property Advisory
+
+Property Consultancy
+
+Property Sales & Marketing
+
+Business Goal:
+
+Create a high-converting lead generation platform that establishes authority, builds trust, showcases investment opportunities, and converts visitors into qualified buyers, sellers, and investors.
+
+Brand Identity:
+
+Corporate
+
+Premium
+
+Luxury
+
+Trustworthy
+
+Modern
+
+Investor-focused
+
+Professional
+
+Target Audience:
+
+Property Buyers
+
+Property Sellers
+
+Real Estate Investors
+
+Overseas Pakistanis
+
+Commercial Investors
+
+Residential Buyers
+
+Typography:
+
+Use ONLY:
+
+Headings = Outfit
+
+Body = Jost
+
+Do not use any other font family.
+
+Color Palette:
+
+Primary Blue: #1F2558
+
+Deep Navy: #212864
+
+White: #FFFFFF
+
+Light Gray:  #F4F6F9
+
+Text Gray: #6C6D70
+
+Black: #111111
+
+Design Style:
+
+Modern SaaS + Luxury Real Estate
+
+Use:
+
+Large sections
+
+Premium whitespace
+
+Subtle glassmorphism
+
+Smooth animations
+
+Hover effects
+
+Parallax image movement
+
+Premium card layouts
+
+High-end corporate visuals
+
+Create a sticky transparent navbar.
+
+Navigation:
+
+Home
+
+About
+
+Projects
+
+Buy
+
+Sell
+
+Invest
+
+Blog
+
+Contact
+
+Add CTA button:
+
+Book Consultation
+
+Homepage Structure:
+
+1. Hero Section
+
+Full viewport height.
+
+Luxury real estate video background.
+
+Headline:
+
+Invest Smart. Buy Better. Build Wealth With Confidence.
+
+Subheadline:
+
+Helping investors, buyers, and sellers make profitable real estate decisions through expert advisory and premium opportunities.
+
+CTA:
+
+Book Free Consultation
+
+WhatsApp Expert
+
+Trust indicators:
+
+1000+ Happy Clients
+
+Verified Projects
+
+Professional Advisors
+
+Karachi-Based Team
+
+2. User Segmentation Section
+
+Three premium cards:
+
+Buy Property
+
+Sell Property
+
+Invest Property
+
+Each card should have icon, short description, CTA.
+
+3. About Section
+
+Company overview.
+
+Mission.
+
+Vision.
+
+Values.
+
+Professional imagery.
+
+4. Why Choose Aitemad
+
+6 premium feature cards:
+
+Verified Opportunities
+
+Property Experts
+
+Legal Guidance
+
+Market Analysis
+
+Investment Planning
+
+Dedicated Support
+
+5. Featured Projects
+
+Luxury project grid.
+
+Filters:
+
+Residential
+
+Commercial
+
+Investment
+
+Ready Possession
+
+Cards include:
+
+Project Image
+
+Location
+
+ROI Potential
+
+Status
+
+Payment Plan
+
+Details Button
+
+6. Investment Calculator
+
+Interactive calculator.
+
+Capture lead before showing results.
+
+7. Property Finder
+
+Advanced search system.
+
+Location
+
+Budget
+
+Property Type
+
+8. Success Stories
+
+Video testimonials carousel.
+
+9. Market Insights
+
+Blog preview section.
+
+10. Consultation Funnel
+
+Large conversion section.
+
+Form:
+
+Name
+
+Phone
+
+Email
+
+Budget
+
+Interest
+
+11. FAQ Section
+
+SEO optimized.
+
+12. Footer
+
+Address:
+
+1/3C, 6 Block, PECHS Extension Block 6 P.E.C.H.S., Karachi, 75400
+
+Phone:
+
+0325 5822254
+
+Social Links:
+
+LinkedIn:
+
+https://www.linkedin.com/company/aitemad-marketing
+
+Facebook:
+
+https://www.facebook.com/profile.php?id=100091963865645
+
+SEO Requirements:
+
+Perfect semantic HTML.
+
+Schema markup.
+
+Open Graph tags.
+
+Twitter Cards.
+
+Local Business Schema.
+
+FAQ Schema.
+
+Blog Schema.
+
+Project Schema.
+
+Fast Core Web Vitals.
+
+90+ Lighthouse Score.
+
+Responsive Design:
+
+Desktop
+
+Tablet
+
+Mobile
+
+Animation Requirements:
+
+Framer Motion style animations.
+
+Fade-up effects.
+
+Scroll reveals.
+
+Counter animations.
+
+Smooth page transitions.
+
+Lead Generation Requirements:
+
+WhatsApp floating button.
+
+Sticky consultation button.
+
+Contact forms.
+
+Book appointment forms.
+
+Lead capture popups.
+
+Trust Building Requirements:
+
+Client testimonials.
+
+Case studies.
+
+Office photos.
+
+Professional team section.
+
+Certifications section.
+
+Market reports.
+
+Create a premium, modern, investor-focused real estate website that looks significantly more professional, luxurious, and conversion-focused than GFS Builders while maintaining strong corporate credibility and exceptional user experience.
+
+
+MOBILE RESPONSIVENESS (CRITICAL REQUIREMENT)
+
+The website must be fully responsive and optimized for Mobile, Tablet, Laptop, and Desktop devices.
+
+Mobile-First Design Approach:
+
+• Design mobile layouts first, then scale up for tablet and desktop.
+• No horizontal scrolling on any device.
+• All content must fit perfectly within the viewport.
+• Maintain excellent readability and spacing on all screen sizes.
+
+Responsive Breakpoints:
+
+• Mobile: 320px – 767px
+• Tablet: 768px – 1024px
+• Desktop: 1025px+
+
+Mobile Optimization Requirements:
+
+• Sticky mobile header.
+• Mobile hamburger navigation with smooth animation.
+• Full-screen mobile menu.
+• Touch-friendly buttons (minimum 48px height).
+• Click-t...

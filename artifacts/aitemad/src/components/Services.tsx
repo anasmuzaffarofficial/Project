@@ -1,5 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
+import { Link } from 'wouter';
 import { Building2, Home, TrendingUp, ArrowRight } from 'lucide-react';
 import { Card, CardContent } from '@/components/ui/card';
 
@@ -10,21 +11,21 @@ export function Services() {
       description: "Find your dream home or commercial space from our curated portfolio of verified properties.",
       icon: Home,
       cta: "Find Properties",
-      href: "#finder"
+      href: "/properties?purpose=Sale"
     },
     {
       title: "Sell Property",
       description: "List your property with us for maximum visibility and get the best market value securely.",
       icon: Building2,
       cta: "List Your Property",
-      href: "#contact"
+      href: "/add-property"
     },
     {
       title: "Invest Property",
       description: "Strategic investment planning with high ROI potential for long-term wealth generation.",
       icon: TrendingUp,
       cta: "Explore Opportunities",
-      href: "#projects"
+      href: "/properties?type=Investment"
     }
   ];
 
@@ -52,12 +53,12 @@ export function Services() {
                   </div>
                   <h3 className="text-2xl font-semibold mb-3 text-gray-900">{service.title}</h3>
                   <p className="text-gray-600 mb-8 flex-grow">{service.description}</p>
-                  <a 
+                  <Link
                     href={service.href}
                     className="inline-flex items-center text-primary font-semibold group-hover:text-blue-700 transition-colors"
                   >
                     {service.cta} <ArrowRight size={18} className="ml-2 transform group-hover:translate-x-1 transition-transform" />
-                  </a>
+                  </Link>
                 </CardContent>
               </Card>
             </motion.div>
